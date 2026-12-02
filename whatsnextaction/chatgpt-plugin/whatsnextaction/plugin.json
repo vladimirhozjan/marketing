@@ -1,0 +1,97 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "whatsnextaction",
+  "version": "1.0.1",
+  "description": "Capture, clarify and plan your tasks from ChatGPT: inbox, next actions, projects and Today.",
+  "author": {
+    "name": "QubForge d.o.o.",
+    "email": "hello@whatsnextaction.com",
+    "url": "https://whatsnextaction.com"
+  },
+  "homepage": "https://whatsnextaction.com/help/connect-ai",
+  "keywords": ["productivity", "tasks", "todo", "next-actions", "planning", "inbox", "projects", "weekly-review"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "WhatsNextAction",
+        "shortDescription": "Know your next action",
+        "longDescription": "WhatsNextAction is a calm task system: capture everything, clarify it into next actions, and review it every week. Connect it to ChatGPT and run your lists in plain language.\n\nWhat you can do:\n- Capture anything into your Inbox the moment it comes up.\n- Clarify inbox items into next actions, projects or dated tasks.\n- See what's on Today and what to do next.\n- Track what you're waiting for and what you've delegated.\n- Run your Weekly Review together with ChatGPT.\n- Work with projects, tags, due dates, recurring actions and templates.\n\nEvery tool is marked read-only or destructive, so ChatGPT asks before it changes anything. Sign in with your WhatsNextAction account; ChatGPT sees only your own lists.",
+        "developerName": "QubForge, tehnološke rešitve, d.o.o.",
+        "category": "Productivity",
+        "capabilities": [
+          "Capture to Inbox",
+          "Clarify inbox items",
+          "Plan Today",
+          "Manage projects and next actions",
+          "Track Waiting For",
+          "Weekly Review"
+        ],
+        "websiteURL": "https://whatsnextaction.com",
+        "supportURL": "https://whatsnextaction.com/help/connect-ai",
+        "privacyPolicyURL": "https://whatsnextaction.com/legal/privacy",
+        "termsOfServiceURL": "https://whatsnextaction.com/legal/terms",
+        "defaultPrompt": [
+          "What's on my Today list?",
+          "Add \"call the dentist\" to my inbox.",
+          "Help me clarify my inbox, one item at a time."
+        ],
+        "brandColor": "#0E7490",
+        "brandColorDark": "#22D3EE",
+        "composerIcon": "./assets/logo.png",
+        "logo": "./assets/logo.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Capture a thought to the Inbox",
+              "prompt": "Add \"call the dentist\" to my WhatsNextAction inbox.",
+              "tools_triggered": "create_stuff",
+              "expected_behavior": "Creates one Inbox item titled \"call the dentist\" and confirms it was captured."
+            },
+            {
+              "description": "Show today's list",
+              "prompt": "What's on my Today list in WhatsNextAction?",
+              "tools_triggered": "list_items",
+              "expected_behavior": "Reads the Today list and shows today's actions in order, without changing anything."
+            },
+            {
+              "description": "Clarify the Inbox step by step",
+              "prompt": "Help me clarify my WhatsNextAction inbox, one item at a time.",
+              "tools_triggered": "list_items, clarify_stuff",
+              "expected_behavior": "Lists the Inbox, asks what each item is, and only after the user answers turns it into an action or a project."
+            },
+            {
+              "description": "Show what I'm waiting for",
+              "prompt": "What am I waiting for from other people?",
+              "tools_triggered": "list_items",
+              "expected_behavior": "Reads the Waiting For list and shows each item with who it waits on and since when."
+            },
+            {
+              "description": "Create a project with its first step",
+              "prompt": "Create a project \"Plan team offsite\" with the first step \"Email Ana about dates\".",
+              "tools_triggered": "create_project, create_action",
+              "expected_behavior": "Creates an active project and one action in it, which becomes the project's next action."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Weather question unrelated to tasks",
+              "prompt": "What's the weather in Ljubljana tomorrow?"
+            },
+            {
+              "description": "Creative writing unrelated to tasks",
+              "prompt": "Write a short poem about autumn."
+            },
+            {
+              "description": "Booking a flight, which the plugin cannot do",
+              "prompt": "Book me a flight to London next Friday."
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "This plugin does not sell products or process payments inside ChatGPT."
+      }
+    }
+  }
+}

@@ -152,7 +152,7 @@ Product Hunt (ob native zagonu).
 
 **Letni lok po fazah (petkovi videi) 📝:**
 - **Faza 1 · zagon in temelji (tedni 1–8):** *Get it out of your head.* "It's out", nato pet korakov v vsakdanjem jeziku, po eden na teden, potem Waiting For, Context tags.
-- **Faza 2 · trenutki olajšanja (nov–dec):** *A system you can trust.* Situacijski videi (A); december: "Someday/Maybe za novo leto", "Weekly Review leta". Prvi citati beta uporabnikov.
+- **Faza 2 · trenutki olajšanja (nov–dec):** *A system you can trust.* Situacijski videi (A); december: "Someday/Maybe za novo leto", "Weekly Review leta". Prvi citati beta uporabnikov. ✅ Citatov ne zbiramo, samo kar pride samo po mailu (Vladimir, 20. 11.).
 - **Faza 3 · januarski vrh (jan–feb):** *Systems, not resolutions.* Največja sezona iskanja produktivnostnih aplikacij; najbolj metodološki del leta; serija Founder voice v 3 delih. Prva resna revizija strategije.
 - **Faza 4 · globina in zaupanje (mar–apr):** *Your weekly 15 minutes.* Weekly Review kot ritual, konteksti, reference, ponavljajoče akcije (Pro). Zgodbe pravih uporabnikov. Mehki uvod Team paketa (LinkedIn).
 - **Faza 5 · ekipe in delegiranje (maj–jun):** *Waiting for nobody.* Team na LinkedIn; na TikTok/Shorts ostane B2C. "Spring cleaning".
@@ -201,8 +201,10 @@ Product Hunt (ob native zagonu).
 | #2 Clarify (23. 10.) | 272 | 160 | 71 | 31 | 24 |
 | #3 Next + Today (30. 10.) | 786 | 45 | 7 | 22 | 24 |
 | #4 Waiting For (6./7. 11.) | 800 | 43 | 19 | 27 | 24 |
+| #5 Context tags (13. 11.) | 723 | 42 | 42 | 33 | 33 (+9, vsi nepotrjeni; pravih +0) |
+| #6 Weekly Review (20. 11.) | 738 | 28 | 24 | 51 | 40 (+7: 2 naša review računa, 1 nepotrjen, 4 potrjeni; vir videov 0) |
 
-Povprečen ogled na TikToku: 6,6 s → 1,8 s → 1,5 s → 1,6 s → 1,4 s. #4: TikTok, IG in YouTube objavljeni sob 7. 11., prebrano na dan 2.
+Povprečen ogled na TikToku: 6,6 s → 1,8 s → 1,5 s → 1,6 s → 1,4 s → 1,3 s → 1,39 s. #4: TikTok, IG in YouTube objavljeni sob 7. 11., prebrano na dan 2.
 
 ### Zagon "It's out": dan 1 (pet 9. 10. 2026, ~8 h po objavi; prebrano prek Claude in Chrome)
 | Kanal | Metrika | Vrednost |
@@ -291,3 +293,35 @@ Za primerjavo: personal #1 (15. 9.) 1.497 prikazov, 49 reakcij, 12 komentarjev.
 - **Vzorec se ponavlja četrti teden:** TikTok ~800 ogledov iz algoritma, odhod pri 0:01; IG ~45; YouTube skoraj nič; LinkedIn QF ~30 prikazov.
 - **Hook "Three people" ni premaknil prve sekunde** (1,4 s proti 1,6 s pri #3). Vprašanje kot napis gledalca ne ustavi.
 - **Registracije: 0 novih od 19. 10.** (3 tedne, ~3.000 ogledov skupaj). Videi prinašajo doseg na TikToku, ne pa ljudi v aplikacijo.
+
+### Video #5 Context tags: dan 4 (tor 17. 11. 2026; vse štiri objavljene pet 13. 11.; analitika zamaknjena s pon na tor; prebrano prek Claude in Chrome)
+| Kanal | Metrika | #5 dan 4 | #4 dan 3 |
+|---|---|---|---|
+| LinkedIn QubForge (1:1) | prikazi / ogledi / kliki / reakcije / ER | **33 / 8 / 0 / 1** / 3,0 % · #4 zdaj 47 / 15 · QF #2 zdaj 63 prikazov, 2 klika · stran 17. 10.–15. 11.: 308 prikazov (+224 %), 9 reakcij, 1 repost | 27 / 10 / 0 / 1 |
+| TikTok (hook: "take out the trash") | ogledi / skupni čas / povp. čas / do konca | **723** / 15 min 51 s / **1,3 s** / 0 % · 3 všečki, 0 komentarjev, deljenj, shranjenih, sledilcev · For You 98,9 % · večina odide pri **0:01** | 800 / 18 min 43 s / 1,4 s / 0,3 % |
+| YouTube Short | ogledi / naročniki / zadnjih 48 h | **42** / 0 / 9 · **vir v 48 h: 100 % iskanje v YouTubu** (prvič) · nadaljevanje ogleda 15,2 %, povlečeno stran 84,8 % | 19 / — / 0 |
+| Instagram Reel | ogledi / gledalci / interakcije | **42** / 22 (71,4 % nesledilci) / 3 všečki, 0 komentarjev, shranjenih, deljenj · povp. čas 0:03 · obiski profila 0, sledilci 0 | 43 / 18 / 2 všečka |
+| Admin WNA | uporabniki / registracije ta teden / DAU | **33** / 9 (od pon 16. 11.) / 2 · od tega **8 testnih** (example.com, test.com, "testuser…" od pon 11:10 dalje), **1 gmail** (tor 10:03, morda pravi), plus račun za pregled App Store (13. 11., Team) · opravljeno ta teden 23 · stuff 91, akcije 834 · Inbox povp. 11 · verzija 1.2.87 | 24 / 0 / 1 |
+
+**Ugotovitve (📝 Claude):**
+- **Peti teden isti vzorec:** TikTok ~700–800 ogledov, odhod pri 0:01 (1,3 s, najnižje doslej). Hook "take out the trash" prve sekunde ni premaknil.
+- **YouTube: prvi promet iz iskanja.** 42 ogledov (2× več kot #4), zadnjih 48 h vseh 9 iz iskanja. Naslov z vsakdanjo bolečino deluje v iskanju, kar potrjuje V7 (članki z bolečino v naslovu).
+- **LinkedIn QF raste počasi:** stran +224 % v 30 dneh (308 prikazov), a iz zelo nizke osnove.
+- **Registracije: 9 novih, vsi nepotrjeni** (8 testnih, 1 gmail); pravih novih 0. ✅ Vladimir (17. 11.): verjetno recenzenti iOS aplikacije, ki so samo preizkusili registracijo brez potrditve e-pošte. Nepotrjeni računi niso uporabniki: tudi gmail račun je nepotrjen, zato je **pravih novih uporabnikov 0**. Od zdaj štejem samo potrjene račune.
+- Merjenje vira (FEAT-137) bo prvič pokazalo, od kod pride en pravi uporabnik; do takrat ne vemo.
+
+### Video #6 Weekly Review: dan 3 (pon 23. 11. 2026; vse štiri objavljene pet 20. 11.; prebrano prek Claude in Chrome)
+| Kanal | Metrika | #6 dan 3 | #5 dan 4 |
+|---|---|---|---|
+| LinkedIn QubForge (1:1) | prikazi / ogledi / kliki / reakcije / ER | **51 / 14 / 1 / 1** / 3,92 % · #5 zdaj 48 / 12 · QF #2 zdaj 73 prikazov, 2 klika · stran 23. 10.–21. 11.: 339 prikazov (+145,7 %), 10 reakcij, 1 repost | 33 / 8 / 0 / 1 |
+| TikTok (hook: "Friday, 5 pm") | ogledi / skupni čas / povp. čas / do konca | **738** / 17 min 38 s / **1,39 s** / 0,4 % · 2 všečka, 0 komentarjev, deljenj, shranjenih, sledilcev · For You 99,0 % · večina odide pri **0:01** | 723 / 15 min 51 s / 1,3 s / 0 % |
+| YouTube Short | ogledi / komentarji | **24** / 0 · podrobnosti niso brane | 42 |
+| Instagram Reel | ogledi / gledalci / interakcije | **28** / 16 (76,9 % nesledilci) / 4 všečki (eden nhozjan), 0 komentarjev, shranjenih, deljenj · povp. čas **0:01** · obiski profila 0, sledilci 0 · #5 zdaj 45 | 42 / 22 / 3 všečki |
+| Admin WNA | uporabniki / registracije danes / DAU, WAU, MAU | **40** / 2 / 4, 9, 10 · novi od 17. 11.: claude-review@ in chatgpt-review@ (naša računa za pregled v registrih), testuser8899 (nepotrjen), **potrjeni**: helensaunders.42623@gmail (19. 11.), violetgill.26356@gmail (19. 11.), info@machos.si (22. 11.), katrinaflores.73411@gmail (23. 11., aktivna 16 min) · verzija 1.2.93 · **vir (30 dni, prvič izmerjen): Google Play 13 registracij, splet brez kampanje 75 obiskovalcev / 3 registracije / 1 aktiviran, App Store 1** · Email to Inbox 1 aktiven naslov | 33 (pravih +0) |
+
+**Ugotovitve (📝 Claude):**
+- **Šesti teden isti TikTok vzorec:** ~740 ogledov, odhod pri 0:01. Hook s časom ("Friday, 5 pm") prve sekunde ni premaknil.
+- **LinkedIn QF: najboljši video doslej** (51 prikazov, 14 ogledov, prvi klik na videu). Stran v 30 dneh 339 prikazov.
+- **YouTube pade** na 24 (#5: 42, ki je imel promet iz iskanja).
+- **Instagram stoji** (28, odhod pri 0:01); obvestilo "Your email may not be secure" (23. 11.): Vladimir je dodal drug email na Meta račun.
+- **Registracije prihajajo iz trgovin, ne iz videov.** Merjenje vira prvič kaže: Google Play 13 od 17 registracij v 30 dneh. Vzorec imen ime+priimek.5 števk@gmail (doralyons, helensaunders, violetgill, katrinaflores) je verjetno Googlov pregled ali testne naprave, ne pravi ljudje; ⬜ Vladimir preveri v Play Console (pre-launch report). Edini verjetno pravi novi: info@machos.si (slovensko podjetje, splet). Iz videov ni nobene registracije z UTM kampanjo.

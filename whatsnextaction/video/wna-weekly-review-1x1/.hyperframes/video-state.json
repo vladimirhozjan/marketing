@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "historyId": "afccc0a1-6168-468e-aa99-7ffe283319fc",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/Inter-Bold.ttf": {
+      "hash": "288316099b1e0a47a4716d159098005eef7c0066921f34e3200393dbdb01947f",
+      "content": "/Users/vladimirhozjan/.cache/hyperframes/history/afccc0a1-6168-468e-aa99-7ffe283319fc/blobs/28/288316099b1e0a47a4716d159098005eef7c0066921f34e3200393dbdb01947f"
+    },
+    "assets/Inter-SemiBold.ttf": {
+      "hash": "78a843fade9d4612a5567302fb595b56976eb5fcebf4fea5a5912d638bafcde3",
+      "content": "/Users/vladimirhozjan/.cache/hyperframes/history/afccc0a1-6168-468e-aa99-7ffe283319fc/blobs/78/78a843fade9d4612a5567302fb595b56976eb5fcebf4fea5a5912d638bafcde3"
+    },
+    "assets/Montserrat.ttf": {
+      "hash": "498dc34d0fa45288e0ac5345bd385c98bf81c56ee70209aacfb4a22a6510697c",
+      "content": "/Users/vladimirhozjan/.cache/hyperframes/history/afccc0a1-6168-468e-aa99-7ffe283319fc/blobs/49/498dc34d0fa45288e0ac5345bd385c98bf81c56ee70209aacfb4a22a6510697c"
+    },
+    "assets/logo.png": {
+      "hash": "a81c8cfeb42412bff271950db6341188a8783dfbabf8acefafffd88d4e4cd39b",
+      "content": "/Users/vladimirhozjan/.cache/hyperframes/history/afccc0a1-6168-468e-aa99-7ffe283319fc/blobs/a8/a81c8cfeb42412bff271950db6341188a8783dfbabf8acefafffd88d4e4cd39b"
+    },
+    "assets/ui.mp4": {
+      "hash": "7e951a8b986a65a33d3e0d301394ce76ebe6c67016ad65f6fcb0b3b0812f99e4",
+      "content": "/Users/vladimirhozjan/.cache/hyperframes/history/afccc0a1-6168-468e-aa99-7ffe283319fc/blobs/7e/7e951a8b986a65a33d3e0d301394ce76ebe6c67016ad65f6fcb0b3b0812f99e4"
+    },
+    "hyperframes.json": {
+      "hash": "cf5ad958fecbf8718e343cdaa86feeb4965cdf81ecccd345dda62a4472c9eb4f",
+      "content": "/Users/vladimirhozjan/.cache/hyperframes/history/afccc0a1-6168-468e-aa99-7ffe283319fc/blobs/cf/cf5ad958fecbf8718e343cdaa86feeb4965cdf81ecccd345dda62a4472c9eb4f"
+    },
+    "index.html": {
+      "hash": "c6950d06bf41d29f04560178714e7f27975dd944c2287c78609dbf6257cbd356",
+      "content": "/Users/vladimirhozjan/.cache/hyperframes/history/afccc0a1-6168-468e-aa99-7ffe283319fc/blobs/c6/c6950d06bf41d29f04560178714e7f27975dd944c2287c78609dbf6257cbd356"
+    },
+    "package.json": {
+      "hash": "48b5f378bca92b89315442e319284c494f48ca1b340b63d767cb9e651f739e84",
+      "content": "/Users/vladimirhozjan/.cache/hyperframes/history/afccc0a1-6168-468e-aa99-7ffe283319fc/blobs/48/48b5f378bca92b89315442e319284c494f48ca1b340b63d767cb9e651f739e84"
+    },
+    "assets/h9.mp4": {
+      "hash": "d3aed2acabc642a98543c463d638d221f024c5b635567c76d8247fd1f4169002",
+      "content": "/Users/vladimirhozjan/.cache/hyperframes/history/afccc0a1-6168-468e-aa99-7ffe283319fc/blobs/d3/d3aed2acabc642a98543c463d638d221f024c5b635567c76d8247fd1f4169002"
+    },
+    "assets/music.wav": {
+      "hash": "7ea0b4d5079ee384efaee66cadbefd633b347d866394702805b81da4d9090283",
+      "content": "/Users/vladimirhozjan/.cache/hyperframes/history/afccc0a1-6168-468e-aa99-7ffe283319fc/blobs/7e/7ea0b4d5079ee384efaee66cadbefd633b347d866394702805b81da4d9090283"
+    },
+    "assets/vo.wav": {
+      "hash": "e887059c8a84f2f58f4bbfe90773b62323b71aeaf0b2fcd4a1dd3003ac5db1f5",
+      "content": "/Users/vladimirhozjan/.cache/hyperframes/history/afccc0a1-6168-468e-aa99-7ffe283319fc/blobs/e8/e887059c8a84f2f58f4bbfe90773b62323b71aeaf0b2fcd4a1dd3003ac5db1f5"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": {
+      "revision": null,
+      "id": "356b55fa-c19b-48fd-a560-ae5722c78fbc"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "id": "356b55fa-c19b-48fd-a560-ae5722c78fbc",
+        "scope": "project",
+        "report": "/Users/vladimirhozjan/Documents/marketing/whatsnextaction/video/wna-weekly-review-1x1/.hyperframes/artifacts/checks/356b55fa-c19b-48fd-a560-ae5722c78fbc.json",
+        "metadata": {
+          "ok": true,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1795169437915,
+        "contentHash": "50773519ebd721be1a5cc88796b2ba61624bece2d2ad2e19f2cd4a5354e2336c",
+        "revision": null,
+        "inputFingerprint": "87a550599cdcd3cf78c98b27e6eba9853794fa4771fa89c1a910ab00fa1e88ea",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "e4ecfd6a-fa6d-40d9-8abd-bb7f23764db8",
+      "completedAt": 1795169481110,
+      "output": "/Users/vladimirhozjan/Documents/marketing/whatsnextaction/video/wna-weekly-review-1x1/renders/wna-weekly-review-1x1_2026-11-20_11-11-09.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

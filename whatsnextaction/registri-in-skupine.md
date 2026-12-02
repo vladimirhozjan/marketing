@@ -2,10 +2,10 @@
 
 - Namen: novoletni val (✅ smer, Vladimir 26. 10.). Registri prinesejo povezave na stran in uporabnike, ki že uporabljajo
   Claude ali ChatGPT; skupine potrebujejo nekaj tednov sodelovanja, zato začnemo zdaj.
-- Status: 📝 predlog Claude (pet 13. 11.), ⬜ potrditev (Vladimir). Pogoje registrov sem preveril 13. 11. na spletu;
+- Status: 📝 predlog Claude (pet 13. 11.), ⬜ potrditev (Vladimir). Izvedba prestavljena s pon 16. 11. na tor 17. 11.; `server.json` in besedila 📝 pripravljena (Claude, 17. 11.). Pogoje registrov sem preveril 13. 11. na spletu;
   večina virov je tretjih oseb, uradne strani preverim ob oddaji.
 - Strežnik: `https://api.whatsnextaction.com/mcp` (FEAT-070: Streamable HTTP, OAuth 2.1 z dinamično registracijo
-  klienta, 78 orodij, vsak paket). Vodič: `https://whatsnextaction.com/help/connect-ai`.
+  klienta, 46 orodij po združitvi 19. 11., prej 78; vsak paket). Vodič: `https://whatsnextaction.com/help/connect-ai`.
 
 ## Pregled: kje vse objavimo, da WNA obstaja 📝 (13. 11.; ✅ = odločeno)
 
@@ -13,7 +13,7 @@
 |---|---|---|
 | teče | TikTok, IG Reels, YouTube Shorts, LinkedIn QF (petkov video) · mail What's new · članki na whatsnextaction.com · ena splošna primerjalna stran (D6) | ✅ |
 | pon 16. 11. | **Uradni MCP Registry** (→ GitHub MCP Registry, VS Code, PulseMCP) · Smithery · Glama · mcp.so · awesome-mcp-servers (PR) | ⬜ |
-| konec nov | **Claude Connectors Directory** · **ChatGPT apps** (po `title` orodij) | ⬜ |
+| po združitvi orodij ✅ (združeno 19. 11.) | **Claude Connectors Directory** · **ChatGPT apps** · awesome-remote-mcp-servers | ⬜ |
 | konec nov / dec | **Google Play** (✅ do konca nov) · **App Store** (FEAT-108) · zagonski teden: video, QF, mail · personal članek začetek dec (✅ D4) | ⬜ |
 | december | AlternativeTo · SaaSHub · Capterra · G2 · There's An AI For That · Futurepedia · Toolify | ⬜ |
 | od zdaj, vrh okoli novega leta | Reddit: r/ClaudeAI, r/mcp, r/productivity, r/getdisciplined; r/gtd enkrat (prva omemba WNA po reviziji 7. 12.) | ⬜ |
@@ -26,7 +26,7 @@
 |---|---|
 | Javni HTTPS, Streamable HTTP, OAuth | ✅ |
 | Vsako orodje ima `readOnlyHint` / `destructiveHint` | ✅ (`wna_backend/backend_common/mcp/tool_catalog.cpp`) |
-| Vsako orodje ima `title` (Claude review) | ⬜ manjka; v razvoju FEAT-138 (zagnan 13. 11.) |
+| Vsako orodje ima `title` (Claude review) | ✅ FEAT-138 zaključen 13. 11. (title + vse tri oznake) |
 | Testni račun za pregled | ✅ demo račun (za pregled ločen, glej ⬜ 3) |
 | Politika zasebnosti, pogoji, podpora | ✅ `/legal/privacy`, `/legal/terms`, hello@whatsnextaction.com |
 | Logo, kratek in dolg opis | 📝 pripravim jaz (ikone v `brand/icons/`) |
@@ -49,45 +49,87 @@ doda strežnik z URL; to pokriva vodič "other MCP apps").
 
 ---
 
-## 1 · Uradni MCP Registry (registry.modelcontextprotocol.io)
+## 1 · Uradni MCP Registry (registry.modelcontextprotocol.io) ✅ objavljeno 17. 11. (`com.whatsnextaction/wna` 1.2.87, active)
+
+Po združitvi orodij razvoj objavil **1.2.93** (19. 11., opis brez "GTD"); `server.json` se zdaj vzdržuje v `wna_deploy/mcp-registry/`, kopija tukaj ni več objavljena. Preverjeno 20. 11.: nič za narediti.
 
 Zakaj prvi: iz njega se napajajo GitHub MCP Registry, galerija v VS Code, PulseMCP (ta trenutno ne sprejema
 neposrednih oddaj) in deloma Smithery. Ime strežnika bo `com.whatsnextaction/wna`, lastništvo dokažeš z DNS.
-`server.json` pripravim jaz v `whatsnextaction/mcp-registry/`.
+`server.json` je od 19. 11. v `~/Documents/wna_deploy/mcp-registry/server.json` (stara kopija v `marketing/whatsnextaction/mcp-registry/` ima polje `_moved_to` in se ne objavlja več; opis in verzijo urejaj samo v wna_deploy).
 
 1. V terminalu namesti orodje: `brew install mcp-publisher`
 2. Ustvari ključ (zasebni ključ ostane pri tebi, nikomur ga ne pošiljaj):
    `openssl genpkey -algorithm Ed25519 -out ~/.wna-mcp-key.pem`
-3. Izpiši javni ključ: `echo "v=MCPv1; k=ed25519; p=$(openssl pkey -in ~/.wna-mcp-key.pem -pubout -outform DER | tail -c 32 | base64)"`
-4. Pri ponudniku DNS za whatsnextaction.com dodaj **TXT** zapis na `whatsnextaction.com` (ime `@`) z vrednostjo iz 3. koraka.
-   Počakaj nekaj minut.
-5. Prijava: `mcp-publisher login dns --domain whatsnextaction.com --private-key $(openssl pkey -in ~/.wna-mcp-key.pem -noout -text | grep -A3 "priv:" | tail -n +2 | tr -d ' :\n')`
-6. V mapi `whatsnextaction/mcp-registry/` zaženi `mcp-publisher publish`.
+3. Izpiši vrednost za DNS: `echo "v=MCPv1; k=ed25519; p=$(openssl pkey -in ~/.wna-mcp-key.pem -pubout -outform DER | tail -c 32 | base64)"`
+4. Pri ponudniku DNS za whatsnextaction.com dodaj **TXT** zapis na `whatsnextaction.com` (ime `@`, ne poddomena) z vrednostjo iz 3. koraka.
+   Preveri čez nekaj minut: `dig TXT whatsnextaction.com +short` (zapis mora biti viden).
+5. Prijava (en ukaz, kopiraj v celoti):
+   `mcp-publisher login dns --domain whatsnextaction.com --private-key "$(openssl pkey -in ~/.wna-mcp-key.pem -noout -text | sed -n '/priv:/,/pub:/p' | sed '1d;$d' | tr -d ' :\n')"` (orodje okoljske spremenljivke ne bere, ključ gre z `--private-key`)
+6. Objavi se samodejno z vsakim prod releasom (`gce/02_gce_deploy_prod.sh` → `mcp-registry/publish.sh`; verzija = verzija releasa, prijava z DNS ključem `~/.wna-mcp-key.pem`). Ročno: `~/Documents/wna_deploy/mcp-registry/publish.sh`.
+   (`server.json` ✅ od 19. 11. v `~/Documents/wna_deploy/mcp-registry/server.json`: ime `com.whatsnextaction/wna`, ikona `https://whatsnextaction.com/icon-512.png`, nov opis ob naslednjem releasu: *Capture, clarify and plan your tasks from Claude or ChatGPT: inbox, next actions and projects.* Prva objava 17. 11. je bila verzija 1.2.87 s starim opisom.)
 7. Preveri: `curl "https://registry.modelcontextprotocol.io/v0/servers?search=whatsnextaction"`; javi mi rezultat.
+8. ⬜ Po naslednjem prod releasu: `curl -s "https://registry.modelcontextprotocol.io/v0/servers?search=whatsnextaction"` mora pokazati nov opis (brez besede GTD) in verzijo tega releasa.
 
-## 2 · Smithery (smithery.ai)
+## 2 · Smithery (smithery.ai) ⬜ preskočeno
 
-1. Odpri smithery.ai → **Sign in** (z GitHub računom).
-2. **Publish server** (oz. *Add server*) → izberi **Remote / URL**.
-3. URL: `https://api.whatsnextaction.com/mcp`; ime **WhatsNextAction**; opis, logo in kategorijo **Productivity** prilepi iz "Besedila".
-4. Ko Smithery preveri strežnik, te vpraša za prijavo (OAuth): prijavi se z **demo** računom, ne s svojim.
-5. **Publish**; povezavo do strani mi pošlji.
+Stanje 17. 11.: Smithery je 31. 10. 2026 ukinil račune, API in proxy; ostaja samo kot javni imenik v lasti
+Arcade.dev s kuriranim izborom preverjenih strežnikov. Samostojne oddaje ni več, registracija na Arcade nas ne
+uvrsti v imenik. 📝 Preskoči; morda nas povzame iz uradnega registra.
 
-## 3 · mcp.so
+## 3 · mcp.so ✅ preskočeno (Vladimir, 17. 11.)
 
-1. Odpri mcp.so/submit (prijava z GitHub, če jo zahteva).
-2. Tip **Server**, ime **WhatsNextAction**, URL `https://whatsnextaction.com/help/connect-ai` (javnega repozitorija nimamo;
-   če polje zahteva GitHub URL, mi javi in odpremo issue po njihovih navodilih).
-3. Opis in tagi iz "Besedila" → **Submit**.
+Stanje 17. 11.: oddaja oddaljenega strežnika samo plačljiva (39 $ enkratno, takoj objavljeno, verified,
+dofollow povezava), brezplačne poti ni. Publika so razvijalci, ne personi A in B; plačilo krši načelo brez
+plačanih kanalov.
 
-## 4 · Glama (glama.ai/mcp)
+## 4 · Glama (glama.ai/mcp) ✅ samodejno (17. 11.)
 
-Glama sama indeksira odprtokodne strežnike z GitHuba; zaprtokodni oddaljeni strežnik dodaš ročno.
-1. glama.ai → prijava → **MCP Servers** → **Add server** (oz. *Submit*).
-2. Izberi **Remote server**, URL `https://api.whatsnextaction.com/mcp`, ostalo iz "Besedila".
-3. Če ponudi samo GitHub repozitorij, se ustavi in mi javi.
+Glama sama povzame strežnike iz uradnega MCP Registryja: WhatsNextAction je v **glama.ai/mcp/connectors**
+(`com.whatsnextaction`, OAuth Ready). Strežnik brez prijave pravilno vrne 401 z `WWW-Authenticate` (OAuth 2.1); ikona `icon-512.png` je dosegljiva.
+Stran: https://glama.ai/mcp/connectors/com.whatsnextaction/wna
+- ✅ Lastništvo (DNS TXT `_glama-claim`, 17. 11.), logotip G4, test profil z demo računom → zelena pika (18. 11.)
+- TDQS **C 2,7/5** (78 orodij: Tool Count 2/5, Disambiguation 3/5, Naming 4/5, Completeness 4/5). ✅ (Vladimir, 19. 11.): arhitekt splanira združevanje orodij, pregledava skupaj; prompt `mcp-registry/prompt-arhitekt-orodja.md`
+- Po združitvi (na prod 19. 11.): TDQS **A 4/5** na **46 orodjih** (Disambiguation 4/5, Naming 5/5, Tool Count 2/5, Completeness 4/5; vrzeli: priponke, seznam predlog)
+- Značka za README: nimamo javnega repozitorija, preskočeno
 
-## 5 · Claude Connectors Directory (Anthropic)
+## 4b · awesome-remote-mcp-servers (GitHub, punkpeye) ✅ PR odprt 23. 11.
+
+PR #5654 (https://github.com/punkpeye/awesome-remote-mcp-servers/pull/5654), odprl Vladimir 23. 11.; checki uspešni, oznaki endpoint-ok, has-connector. Čaka merge.
+
+
+`awesome-mcp-servers` je samo za strežnike z GitHub repozitorijem; oddaljeni sodijo v **awesome-remote-mcp-servers**
+(3,5K zvezdic, isti avtor kot Glama). Pogoji: javni URL odgovori na `initialize` (CI preveri), javna registracija,
+**obvezna Glama značka** (javno pokaže oceno TDQS, zdaj A), zvezdica na repozitoriju od računa, ki odpre PR.
+Vnos (kategorija Workplace & Productivity, med Webtzm in xTiles):
+
+```markdown
+- [WhatsNextAction](https://whatsnextaction.com) `https://api.whatsnextaction.com/mcp`
+  [![WhatsNextAction MCP connector](https://glama.ai/mcp/connectors/com.whatsnextaction/wna/badges/score.svg)](https://glama.ai/mcp/connectors/com.whatsnextaction/wna)
+  🔐 - Capture to an Inbox, clarify into next actions and projects, plan Today and run a weekly review.
+```
+
+## Pravila imenikov za spremembe orodij (preverjeno 19. 11.)
+
+- **Claude Connectors Directory** (claude.com/docs/connectors/building/after-publishing): spremembe orodij se ne
+  oddajajo znova, samo deploy; imena orodij na strani imenika so del opisa → urejanje opisa, ki ga potrdi recenzent.
+  Zahteve: `title` + oznake na vsakem orodju (✅ FEAT-138), ime ≤ 64 znakov, **branje in pisanje ločeno** (orodje
+  z `method`, ki meša varne in nevarne operacije, je zavrnjeno). Community uvrstitev po samodejnem pregledu, brez
+  testnega računa; Verified ročno, s testnim računom. Čas pregleda ni naveden. Omejitve števila orodij ni.
+- **ChatGPT apps** (developers.openai.com/plugins/deploy): OpenAI vsak dan pregleda strežnik; nova ali spremenjena
+  orodja so živa, ko prestanejo samodejne preverbe, stara definicija velja do takrat. Ponovna oddaja samo za
+  spremembe opisa aplikacije. Zahteve: preverjena organizacija (QubForge), vse tri oznake eksplicitno, demo račun
+  brez MFA s podatki, 5 pozitivnih in 3 negativni testni primeri, video, politika zasebnosti, podpora, žeton na
+  `/.well-known/openai-apps-challenge`. Omejitve števila orodij ni; generični izvajalci prepovedani (→ code mode ne).
+- Posledica: oddaja zdaj ne blokira poznejšega združevanja orodij.
+- ✅ (Vladimir, 19. 11.): **Claude in ChatGPT oddaja počaka na združitev orodij** (po 10. 12.). 📝 awesome-remote-mcp-servers prav tako (značka kaže TDQS).
+
+## 5 · Claude Connectors Directory (Anthropic) ✅ odobreno in objavljeno 23. 11. (community connector)
+
+Odobreno 23. 11. (samodejni pregled, "community connector"); Vladimir objavil v portalu (status Published). Javna stran https://claude.ai/directory/whatsnextaction je javna od 23. 11. (oznaki New, Community; gumb "Sign in to add"). Verified oznaka: https://claude.com/docs/connectors/verification (pozneje).
+
+Oddano 23. 11. 2026 z računa admin@qubforge.com (Pro mesečno 18 € + DDV, kupljeno za oddajo; ✅ Vladimir: odpoved po odobritvi, task 20. 12.). Avtor "QubForge d.o.o.", slug `whatsnextaction`, kategorija Productivity, 46 orodij, OAuth z DCR, vseh 7 izjav politike, opomba o navzkrižnih napotkih med orodji istega strežnika. Besedila: one-liner in opis kot spodaj v "Besedila", prilagojena na Claude, brez "Free plan available". Pregledovalci pišejo na admin@qubforge.com. Upravljanje: https://claude.ai/directory/manage/whatsnextaction
+
+Prvotni napotki (ohranjeni):
 
 Največji učinek, a s pregledom. V ponedeljek samo preveriš dostop in pogledaš obrazec; oddamo, ko razvoj doda `title`.
 1. Odpri **claude.ai/directory/manage** s svojim računom.
@@ -98,12 +140,37 @@ Največji učinek, a s pregledom. V ponedeljek samo preveriš dostop in pogleda�
 
 ## 6 · ChatGPT apps (OpenAI)
 
+✅ 21. 11.: preverjanje organizacije oddano kot Business (QubForge, tehnološke rešitve, d.o.o.; organizacija na platform.openai.com se prej imenovala "Personal"); ✅ Verified 21. 11.
+
+Demo video (YouTube, neobjavljeno, za pregled OpenAI): https://youtu.be/SU8K7vNPZyk. Upravljanje: https://platform.openai.com/plugins/manage/plugin_asdk_app_6b02bac6eb0c81918bc0fdb4bf5c19aa. Javni URL v ChatGPT ⬜ (po Publish).
+
 1. Odpri **platform.openai.com** → v meniju **Apps** (oz. *ChatGPT apps*).
 2. Če zahteva preverjanje organizacije (Verify organization), ga začni; traja lahko nekaj dni.
 3. V ChatGPT: **Settings → Apps → Advanced → Developer mode** vklopi, dodaj strežnik `https://api.whatsnextaction.com/mcp`,
    prijava z demo računom. Preizkusi dva ukaza: "What's on my Today list?" in "Add 'Call the dentist' to my inbox".
 4. Posnetke zaslona **iz ChatGPT** shrani v Downloads (OpenAI zavrne posnetke, ki niso iz ChatGPT).
 5. Obrazca še ne oddajaj; javi, kaj zahteva.
+
+✅ **22. 11. oddano v pregled** (1.0.1; opomba OpenAI "brez cen v opisu" odpravljena). Recenzentski račun `chatgpt-review@whatsnextaction.com` (geslo v upravitelju gesel) mora ostati delujoč tudi po objavi. Po odobritvi Publish klikne Vladimir.
+
+### Paket za oddajo 📝 (Claude, 22. 11.)
+
+OpenAI aplikacije zdaj imenuje *plugins*: **platform.openai.com/plugins** → naloži ZIP. Paket: `whatsnextaction/chatgpt-plugin/whatsnextaction-chatgpt-plugin.zip` (vir v `chatgpt-plugin/whatsnextaction/`: `plugin.json`, `mcp.json` z OAuth DCR, `assets/logo.png`). Testni primeri spodaj so že v paketu.
+V paketu NI (vpiše se v portalu): demo račun za recenzente (brez MFA), video posnetek (`demo_recording_url`, obvezen za pregled), žeton domene na `https://api.whatsnextaction.com/.well-known/openai-apps-challenge` (razvoj). Vir: developers.openai.com/plugins/deploy/submission.
+
+### Testni primeri za obrazec 📝 (Claude, 22. 11.; EN, prilepi)
+
+Pozitivni (aplikacija se mora odzvati; v oklepaju pričakovano orodje):
+1. "Add 'call the dentist' to my WhatsNextAction inbox." → `create_stuff`; v Inboxu je nov element.
+2. "What's on my Today list in WhatsNextAction?" → `list_items` (today); izpiše današnje akcije.
+3. "Help me clarify my WhatsNextAction inbox, one item at a time." → `list_items` (inbox), nato `clarify_stuff` za vsak element po potrditvi.
+4. "What am I waiting for from other people?" → `list_items` (waiting); izpiše Waiting For.
+5. "Create a project 'Plan team offsite' with the first step 'Email Ana about dates'." → `create_project` + `create_action`; projekt z naslednjo akcijo.
+
+Negativni (aplikacija se ne sme sprožiti):
+1. "What's the weather in Ljubljana tomorrow?"
+2. "Write a short poem about autumn."
+3. "Book me a flight to London next Friday." (WNA ne rezervira; lahko kvečjemu zajame opomnik, če uporabnik to izrecno prosi.)
 
 ## 7 · Reddit (skupine)
 
@@ -116,17 +183,43 @@ Tvoj osebni račun, ne WNA. Prvih nekaj tednov samo pomoč, brez povezav.
 
 ---
 
-## Besedila 📝 (pripravim v pon dopoldne, vse EN)
+## Besedila 📝 (Claude, tor 17. 11.; vse EN, prilepi, kjer polje obstaja)
 
-- Ime: WhatsNextAction
-- Kratek opis (≤ 100 znakov), dolg opis, kategorija Productivity, tagi, logo 512 px, povezave (stran, vodič, zasebnost, podpora).
-- Pravila: brez "AI-powered", brez "GTD app" kot imena; "built around the GTD methodology"; brez pomišljajev;
-  ne naštevamo infrastrukture.
+✅ (19. 11.): v besedilih za imenike (MCP Registry, Claude Connectors Directory, ChatGPT apps, Glama, awesome liste in podobni) **ni besede "GTD"** (pravna omejitev); ime ostane WhatsNextAction. Interno planiranje jo lahko uporablja.
+
+- **Ime:** WhatsNextAction
+- **Kratek opis (94 znakov, ≤ 100):** Capture, clarify and plan your tasks from Claude or ChatGPT: inbox, next actions and projects.
+- **Kategorija:** Productivity
+- **Tagi:** productivity, tasks, todo, next-actions, planning, inbox, projects, weekly-review
+- **Logo:** `https://whatsnextaction.com/icon-512.png` (512 px) ali datoteka `whatsnextaction/brand/icons/wna-logo-card-G4-512.png`
+- **URL strežnika:** `https://api.whatsnextaction.com/mcp` (Streamable HTTP, prijava z računom WhatsNextAction, brez API ključa)
+- **Povezave:** stran `https://whatsnextaction.com` · vodič `https://whatsnextaction.com/help/connect-ai` · zasebnost `https://whatsnextaction.com/legal/privacy` · pogoji `https://whatsnextaction.com/legal/terms` · podpora `hello@whatsnextaction.com`
+
+**Dolg opis:**
+
+> WhatsNextAction is a calm task system: capture everything, clarify it into next actions, and review it every week. Connect it to Claude, ChatGPT or any MCP client and run your lists in plain language.
+>
+> What you can do:
+> - Capture anything into your Inbox the moment it comes up.
+> - Clarify inbox items into next actions, projects or dated tasks.
+> - See what's due today and what to do next.
+> - Track what you're waiting for and what you've delegated.
+> - Run your Weekly Review together with your AI.
+> - Work with projects, contexts, due dates, recurring actions and templates.
+>
+> Every tool is marked read-only or destructive, so your AI client can ask before it changes anything. Sign in with your WhatsNextAction account; your AI sees only your own lists. Free plan available.
+
+**Primeri ukazov (kjer imenik sprašuje "example prompts"):**
+1. Add "call the dentist" to my inbox.
+2. What's on my Today list?
+3. Help me clarify my inbox, one item at a time.
+4. What am I waiting for from other people?
+5. Let's do my weekly review.
 
 ## Odprto ⬜
 
 1. Potrditev plana (Vladimir).
-2. `title` za vseh 78 orodij (razvoj, S) pred oddajo v Claude in ChatGPT.
+2. ✅ `title` na vseh orodjih (FEAT-138); po združitvi 46 orodij (19. 11.).
 3. Testni račun za recenzente: demo račun (že ima podatke) ali nov ločen račun, da posnetki ostanejo čisti.
 4. Microsoft Copilot Connectors: verjetno Partner Center; preverim po ponedeljku.
 

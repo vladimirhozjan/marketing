@@ -1,0 +1,24 @@
+{
+  "_moved_to": "wna_deploy/mcp-registry/server.json (2026-11-19); this copy is no longer published",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.whatsnextaction/wna",
+  "title": "WhatsNextAction",
+  "description": "Capture, clarify and plan your tasks from Claude or ChatGPT. Built around the GTD methodology.",
+  "version": "1.2.87",
+  "websiteUrl": "https://whatsnextaction.com/help/connect-ai",
+  "icons": [
+    {
+      "src": "https://whatsnextaction.com/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.whatsnextaction.com/mcp"
+    }
+  ]
+}

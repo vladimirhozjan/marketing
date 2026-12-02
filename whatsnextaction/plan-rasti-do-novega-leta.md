@@ -73,7 +73,7 @@ Ljudje, ki uporabljajo Claude ali ChatGPT za delo, iščejo, kam priklopiti svoj
 3. **Članek na strani:** "How to use Claude as your personal assistant for tasks (with MCP)": SEO za rastoče iskanje.
 
 ### V4 · Tvoja mreža ✅ D8: osebnega nagovarjanja ni (Vladimir, 13. 11.: mreža ni aktivna); ostane samo točka 2
-1. **50 osebnih sporočil** (LinkedIn, mail) ljudem iz tvoje mreže, ki vodijo ljudi ali imajo polno glavo (bivši sodelavci Iskratel, Inova, NiceHash, partnerji): "Zgradil sem orodje zase; ali bi ga 2 tedna preizkusil in mi povedal, kaj manjka? Dobiš Pro za eno leto." Cilj: 20 aktivnih, 5 citatov, 3 Team ekipe. Osnutke sporočil napišem jaz, pošlješ ti.
+1. **50 osebnih sporočil** (LinkedIn, mail) ljudem iz tvoje mreže, ki vodijo ljudi ali imajo polno glavo (bivši sodelavci Iskratel, Inova, NiceHash, partnerji): "Zgradil sem orodje zase; ali bi ga 2 tedna preizkusil in mi povedal, kaj manjka? Dobiš Pro za eno leto." Cilj: 20 aktivnih, 5 citatov, 3 Team ekipe. ✅ Citatov ne zbiramo, samo kar pride samo po mailu (Vladimir, 20. 11.). Osnutke sporočil napišem jaz, pošlješ ti.
 2. **Personal LinkedIn (✅ D4, Vladimir 13. 11.):** pravilo "personal nikoli ne prodaja WNA" ostane. Personal članek na začetku decembra, ko sta zunaj iOS in **Android (Vladimir: Play Store do konca novembra)**; datum ⬜.
 3. **Team paket:** 3 majhne ekipe iz mreže, brezplačno do konca januarja v zameno za študijo primera (QubForge objava januarja).
 

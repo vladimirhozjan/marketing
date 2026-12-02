@@ -1,4 +1,85 @@
-# Checklista (stanje: petek 13. 11. 2026)
+# Checklista (stanje: ponedeljek 30. 11. 2026)
+
+## Danes, pon 30. 11.
+- [x] #7 pregled ✅ (Vladimir, 30. 11.)
+- [x] #7 objava na vseh štirih (Vladimir, pon 30. 11.): LinkedIn QF https://lnkd.in/p/d_eKxW4K · IG https://www.instagram.com/p/DgXLR3PKohl/ · TikTok https://www.tiktok.com/@whatsnextaction/video/7713907895548546326 · YT https://youtube.com/shorts/tMpn26_XNWI
+- [x] What's new november osnutek 📝 (Claude): `whatsnextaction/objave/2026-11-30-mail-whats-new-november.md`
+- [ ] What's new: čaka odobritev Google Play (v pregledu od 30. 11.); nato potrditev + pošiljanje iz admina (Vladimir)
+- [x] Scenarij #8 Email to Inbox 📝 (Claude): `whatsnextaction/objave/2026-12-04-video-email-to-inbox.md`
+- [x] Potrditev #8 ✅ (Vladimir, pon 30. 11.)
+- [ ] #8 demo nabiralnik + 4 maili (Vladimir, do čet zjutraj); UI posnetki em-01..03 čet 3. 12. zjutraj (Vladimir; sre 2. 12. Bitcoin predavanje), montaža čet popoldne
+- [ ] #8 demo račun, PDF, H11, Julian, glasba, predloga (Claude)
+
+## Danes, pet 27. 11.
+- [x] #7 UI posnetki xp-01..03 (Vladimir, 8:44–8:49; zemljevid polnjen v živo prek MCP)
+- [x] #7 montaža (Claude): `whatsnextaction/video/wna-christmas-project-9x16.mp4` in `-1x1.mp4`, 23,5 s; naslovnica in sličica
+- [x] ~~#7 pregled in objava~~ → pon 30. 11.
+
+## Danes, sre 25. 11.
+- [x] Demo račun za #7: zemljevid Christmas izpraznjen (ostane samo Christmas), backlog prazen (Claude)
+- [ ] UI posnetki xp-01..03 (Vladimir); Claude med snemanjem prek MCP dodaja 4 veje + 12 idej
+- [ ] Glama povezava na `/help/connect-ai` (prompt za razvoj dan), nato dopolni opis PR #5654 (Vladimir)
+
+## Danes, tor 24. 11.
+- [x] Besedilo personal #3 obnovljeno v datoteki (izbrisano ob 10:18)
+- [x] Personal #3 objavljen → https://lnkd.in/p/dwicbCdw
+- [x] Scenarij #7 ✅ potrjen (Vladimir): hook A, namizni posnetek, 3D H10 da, kartica brez napovedi in čim krajša
+- [x] Demo račun: projekt Christmas + zemljevid 4 veje, 12 idej (Claude)
+- [x] Julian (Whisper ✅), glasba, predloga 9:16 + 1:1 (Claude)
+- [x] H10: ključni kader 3 ✅ (Vladimir); video 2 ✅ (Vladimir), vstavljen v predlogo
+- [ ] Sre 25. 11.: UI posnetki xp-01..03 na namiznem spletu (Vladimir); prej preveri razporeditev vej
+
+## Danes, pon 23. 11.
+- [x] Analitika #6 dan 3 (Claude) → `whatsnextaction/marketing-plan.md` pogl. 11: TikTok 738 (1,39 s) · YT 24 · LinkedIn QF 51 (14 ogledov, 1 klik) · IG 28 · admin 40 (+7; Google Play 13 od 17 registracij v 30 dneh, verjetno testne naprave; pravi verjetno 1: info@machos.si)
+- [x] #7 tema ✅ (Vladimir, 23. 11.): "Christmas is a project", projekt + brainstorm, brez AI; AI asistent → #9 pet 11. 12.
+- [x] Scenarij #7 📝 (Claude) → `whatsnextaction/objave/2026-11-27-video-christmas-project.md`; potrditev tor 24. 11. (Vladimir): hook, naprava (namizni zemljevid ali iPhone), 3D H10 da/ne, napoved #8
+- [x] `whatsnextaction/feature-list.md` dopolnjen (Claude): pogl. 11 "Novo od 15. 9." (brainstorm, AI asistent, MCP, Horizons, predloge, Calendar sync, foto/glas, Share, native aplikaciji), paketi, roadmap, vrstni red videov
+- [x] What's new november → pon 30. 11. (✅ Vladimir, 23. 11.): izšli mobilni aplikaciji; Claude pregleda vse izide novembra
+
+## Danes, ned 22. 11.
+- [x] Personal #3 besedilo v3 ✅ (Vladimir, 22. 11.) po oceni petih LinkedIn person (~6 → ~8): začetek "Speed is no longer my problem. Focus is.", razlaga agentov, "Last week they built the Android app for the platform", "the app stores", odstavek "None of this needs you to write code"
+- [x] Personal #3 besedilo ✅ (Vladimir, 22. 11.): nov zaključni odstavek "For most of my life, work stood between an idea and the thing itself... We are walking into a time when creativity is the work."
+- [x] Personal #3 vizual ✅ (Vladimir, 22. 11.): `personal/video/personal-03-agents-1x1.png`
+- [x] Personal #3 objava tor 24. 11. (Vladimir) → https://lnkd.in/p/dwicbCdw
+
+## Danes, sob 21. 11.
+- [x] Personal #3: "When I ran a large company" namesto "When I was a CEO"; nov konec "Creating has become relatively easy. Choosing what to create has not. That is my work now, and it fulfills me." (✅ Vladimir)
+- [x] Personal #3: Vladimirju še nekaj manjka → ned 22. 11. ✅
+
+## Danes, pet 20. 11.
+- [x] #6 UI posnetki wr-01..03 (Vladimir, 11:04–11:06)
+- [x] #6 montaža (Claude): `whatsnextaction/video/wna-weekly-review-9x16.mp4` (IG, Shorts) in `wna-weekly-review-1x1.mp4` (LinkedIn QF), 21,5 s, −14 LUFS; naslovnica in sličica; rez v `wna-weekly-review/cut_ui.py`
+- [x] #6 pregled ✅ (Vladimir, 20. 11.)
+- [x] #6 objava na vseh štirih (Vladimir, pet 20. 11.; ✅ TikTok dodan): YT https://youtube.com/shorts/ruokb3FUQh0 · TikTok https://www.tiktok.com/@whatsnextaction/video/7710199734882864406 · LinkedIn QF https://www.linkedin.com/posts/qubforge_how-to-do-a-weekly-review-in-15-minutes-activity-7529490615722708992-kZlH · IG https://www.instagram.com/p/Df9cdUZqbAn/
+- [ ] Pon 23. 11.: analitika #6 (Claude)
+- [x] Osnutek personal #3 v1 📝 (Claude, 20. 11., po brainstormu): `personal/objave/2026-11-24-objava-linkedin.md`
+- [x] Personal #3 osnutek v2 (Claude, 20. 11.): urejen z Vladimirjem, ocena 9/10, brez vprašanja na koncu
+- [x] Personal #3: sob 21. 11. preberi v2 in daj predlog, morda manjka nekaj na koncu (Vladimir); vizual ⬜
+
+## Danes, tor 17. 11.
+- [x] Analitika #5 dan 4 (Claude) → `whatsnextaction/marketing-plan.md` pogl. 11: TikTok 723 (1,3 s) · IG 42 · YT 42 (9 iz iskanja, prvič) · LinkedIn QF 33 · admin 33 (+9, vsi nepotrjeni, pravih +0)
+- [x] Testni računi v adminu (8 od pon 16. 11.): ✅ recenzenti iOS, nepotrjeni (Vladimir, 17. 11.); štejem samo potrjene račune, pravih novih 0
+- [x] Registri: `whatsnextaction/mcp-registry/server.json` in besedila 📝 v `registri-in-skupine.md` (Claude)
+- [x] Uradni MCP Registry ✅ objavljen (Vladimir, 17. 11.): `com.whatsnextaction/wna` 1.2.87, status active; naslednji mcp.so, Glama
+- [x] Smithery: oddaja ni več mogoča (od 31. 10. imenik Arcade.dev, kuriran); 📝 preskoči
+- [x] mcp.so ✅ preskočen (Vladimir, 17. 11.): samo plačljiva oddaja 39 $
+- [x] Glama: WNA samodejno v MCP Connectors (iz uradnega registra); lastništvo, logotip, test profil ✅, zelena pika; TDQS C 2,7/5 → ✅ prompt arhitektu za plan združevanja orodij (Vladimir, 19. 11.) → združeno na prod 19. 11.: **A 4/5, 46 orodij**; popravek next action na prod preverjen 20. 11.; uradni registry že 1.2.93 (razvoj, `wna_deploy/mcp-registry/`); besedila za imenike posodobljena na 46 orodij
+- [x] OpenAI preverjanje organizacije QubForge (Business) oddano sob 21. 11. 10:55, ✅ **Verified** isti dan (Vladimir)
+- [x] ChatGPT vtičnik WhatsNextAction 1.0.1 oddan v pregled ned 22. 11. (Vladimir): ZIP `whatsnextaction/chatgpt-plugin/`, domena preverjena, OAuth, recenzentski račun chatgpt-review@whatsnextaction.com, demo video na YouTube (neobjavljeno) https://youtu.be/SU8K7vNPZyk. Čaka OpenAI; Claude Connectors pon 23. 11.
+- [x] Claude Connectors Directory: WhatsNextAction oddan pon 23. 11. (Vladimir) z admin@qubforge.com (Pro mesečno 18 €, odpovedan 23. 11. ob obnovi: dostop do 23. 12., nato preveri, ali je objava še v imeniku). Odobreno (community connector) in objavljeno 23. 11.; javna stran claude.ai/directory/whatsnextaction vidna 23. 11.
+- [x] awesome-remote-mcp-servers PR #5654 odprt pon 23. 11. (Vladimir), checki uspešni; čaka merge.
+- [x] Glama Publisher popravljen (`/legal/privacy`, `/legal/terms`); 19. 11.: Healthy, uptime 100 %, žeton se obnavlja, lastništvo potrjeno
+- [x] Claude/ChatGPT imenik ✅ počaka na združitev orodij (Vladimir, 19. 11.); pravila imenikov preverjena, vnos za awesome-remote-mcp-servers pripravljen
+- [x] MCP Registry `server.json` premaknjen v `wna_deploy/mcp-registry/` (objava z vsakim prod releasom); "GTD" odstranjen iz besedil za imenike (19. 11.)
+- [ ] Po naslednjem prod releasu preveri v registru nov opis in verzijo (`registri-in-skupine.md` §1, korak 8)
+- [x] Registri uskladjeni v WNA prod (projekt WNA marketing): 2 zaključena, 6 odprtih (Claude, 19. 11.)
+- [ ] Registri: izvedba 1–7 (Vladimir)
+- [x] Scenarij #6 Weekly Review 📝 (Claude): `whatsnextaction/objave/2026-11-20-video-weekly-review.md`
+- [x] Potrditev #6 ✅ (Vladimir, 17. 11.) + 3D H9 (oddahne se ob vikendu): ključni kader H9-3d-2, ✅ video **H9-video-2** (Vladimir, 18. 11.)
+- [x] #6 Julian j1–j6 + r1, r2, Whisper ✅ (Claude, sre 18. 11.): `whatsnextaction/video/weekly-review/julian/`
+- [x] #6 glasba, predloga 9:16 + 1:1 (check ✅, poskusni render), H9 brez logotipa, demo račun: Horizons pregledani → 6 korakov (Claude, sre 18. 11.)
+- [x] ~~#6 UI posnetki wr-01..03 (Vladimir, čet 19. 11.)~~ → pet 20. 11.
+- [ ] Osnutek personal #3 (Claude)
 
 ## Danes, pet 13. 11.
 - [x] Reset demo (Claude): Inbox 8, canvas Ana prazen, ostanki #4 in testne akcije v koš; ⚠ "Pull the Q4 numbers" in "Choose tiles" ostala v Today (MCP ju ne premakne)
@@ -15,7 +96,7 @@
 - [x] Prompt za arhitekta (9 razvojnih postavk: merjenje, Empty your head, 14 dni Pro, nadgradnja, maili, priporočila, MCP title, ocene, PH kupon) predan; razvoj zagnan pet 13. 11. (Vladimir); ✅ zdaj samo FEAT-137 merjenje in 138 `title` orodij, nato Android; 139–145 (preizkus, Empty your head, nadgradnja, maili, priporočila, ocene, PH ponudba) šele po 10. 12. Posledice vpisane v plan rasti (V1, V2, V5, V6, cilji, časovnica)
 - [ ] ⬜ App Store / Play besedila ob zagonu brez "14 days of Pro" (preizkusa še ni); dodamo po FEAT-139
 - [x] Besedila za razvoj ✅ (Vladimir, 13. 11.): `whatsnextaction/besedila-rast.md`; brez ankete, Empty your head v obstoječem touru, 4 maili od "Vladimir from WhatsNextAction", mehak ton
-- [ ] Pon 16. 11.: analitika #5 dan 3 (Claude); stare oznake v Context filter (bauhaus, computer, home) ⬜
+- [x] ~~Pon 16. 11.: analitika #5~~ → tor 17. 11.; stare oznake v Context filter (bauhaus, computer, home) ⬜
 - [x] Analitika QF #2 dan 3 (Claude) → `qubforge/marketing-plan.md` pogl. 6: 51 prikazov, 2 klika (3,9 %), 1 reakcija, 1 repost, angažiranost 7,8 %
 
 ## Danes, čet 12. 11.

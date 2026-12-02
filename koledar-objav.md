@@ -43,21 +43,21 @@ Zagon se je premaknil s pon 28. 9. na **pet 9. 10.** (✅ Vladimir, 8. 10.: najp
 | **tor 10. 11. 8:30** | qubforge | **#2 First month** — mejniki WNA + kako delamo | LinkedIn stran | deli zadnji What's new; ✅ besedilo potrjeno čet 5. 11. `qubforge/objave/2026-11-10-objava-linkedin.md`, brez slike ✅ |
 | **pet 13. 11.** | whatsnextaction | **#5 Context tags** — "@errands: what can you do while you're already in town?" Sporočilo 2 | TikTok, Shorts, IG (B) + LinkedIn QF ✅ objavljeno | globalni kontekst filter; scenarij 9. 11.: @computer → @home, hook "Why is 'take out the trash' on your list at work?" `whatsnextaction/objave/2026-11-13-video-context-tags.md` |
 | pon/tor 16.–17. 11. | whatsnextaction | What's new (če izid) | LinkedIn QF, IG, mail | |
-| **pet 20. 11.** | whatsnextaction | **#6 Weekly Review** — "Friday. Fifteen minutes. Nothing falls through." Sporočilo 3, *…a system you can trust.* | LinkedIn, IG (A) | |
-| pon/tor 23.–24. 11. | whatsnextaction | What's new (če izid) | LinkedIn QF, IG, mail | |
-| **tor 24. 11. 8:30** | personal | **#3 A day with my team of agents** ✅ (Vladimir, 19. 10.: nadaljevanje #2) — kaj delajo agenti, kaj ostane meni; material iz Pointeuse | LinkedIn | steber "kako gradim"; nadomesti 📝 "What I learned in the first six weeks" (napake zdaj pokrije #2); osnutek tor 17. 11. |
-| **pet 27. 11.** | whatsnextaction | **#7 Sunday evening** — situacijski: nedelja zvečer, polna glava, en Inbox. Sporočilo 1 | vse štiri (oba) | steber Moment of relief; prvi citat beta uporabnika, če ga imamo |
+| **pet 20. 11.** | whatsnextaction | **#6 Weekly Review** — "Friday. Fifteen minutes. Nothing falls through." Sporočilo 3, *…a system you can trust.* | LinkedIn QF, IG, TikTok, Shorts ✅ objavljeno | 3D H9; `whatsnextaction/objave/2026-11-20-video-weekly-review.md` |
+| ~~pon/tor 23.–24. 11.~~ | whatsnextaction | What's new → pon 30. 11. (✅ Vladimir, 23. 11.) | | izšli mobilni aplikaciji; Claude pregleda vse izide novembra |
+| **tor 24. 11. 8:30** | personal | **#3 A day with my team of agents** ✅ objavljeno (https://lnkd.in/p/dwicbCdw) (Vladimir, 19. 10.: nadaljevanje #2) — kaj delajo agenti, kaj ostane meni; material iz Pointeuse | LinkedIn | steber "kako gradim"; nadomesti 📝 "What I learned in the first six weeks" (napake zdaj pokrije #2); osnutek tor 17. 11. |
+| **pet 27. 11.** | whatsnextaction | **#7 Christmas is a project** — projekt + brainstorm (zemljevid idej) → "Turn into actions", brez AI. Sporočilo 2 | vse štiri (oba) | ✅ (Vladimir, 23. 11.) namesto "Sunday evening" (Inbox že v #1); brez citata |
 
 ## December — most v januar
 
 | Datum | Tok | Objava | Kanal | Opombe |
 |---|---|---|---|---|
-| pon/tor 30. 11.–1. 12. | whatsnextaction | What's new (če izid) | LinkedIn QF, IG, mail | |
+| **pon 30. 11.** | whatsnextaction | **What's new: november** (mobilni aplikaciji iOS in Android + ostali večji izidi; Claude pregleda vse) | e-pošta obstoječim uporabnikom (+ LinkedIn QF, IG?) | prestavljeno s 23. 11. (✅ Vladimir) |
 | **pet 4. 12.** | whatsnextaction | **#8 Email to Inbox (Pro)** — "Forward the email. Forget the email. It's in your Inbox." Sporočilo 1, *Get it out of your head.* | LinkedIn, IG (A) | prvi video s Pro razlogom |
 | **pon 7. 12.** | — | **Revizija po 8 tednih** (od 9. 10.): ogledi/kliki/registracije po platformi in personi → zožanje nabora, ton, ritem | — | `whatsnextaction/marketing-plan.md` pogl. 10 |
 | pon/tor 7.–8. 12. | whatsnextaction | What's new (če izid) | LinkedIn QF, IG, mail | |
 | **tor 8. 12. 8:30** | qubforge | **#3 How we build** — AI-native način gradnje, standardi, EU compliance (ali napoved native aplikacij, če je datum znan) | LinkedIn stran | osnutek tor 1. 12. |
-| **pet 11. 12.** | whatsnextaction | **#9 Someday/Maybe for the new year** — "Not now doesn't mean never. Park the ideas, keep the head clear." Sporočilo 1 | vse štiri (oba) | sezonski; most v januar |
+| **pet 11. 12.** | whatsnextaction | **#9 AI asistent** pred božičem (✅ Vladimir, 23. 11.: AI prihranjen za 14 dni po #7) | vse štiri (oba) | ⬜ Someday/Maybe for the new year se premakne (kam: odprto) |
 | pon/tor 14.–15. 12. | whatsnextaction | What's new (če izid) | LinkedIn QF, IG, mail | |
 | **pet 18. 12.** | whatsnextaction | **#10 Weekly Review of the year** — "One review. The whole year. Fifteen minutes." Sporočilo 3 | vse štiri (oba) | sezonski; zadnji video leta |
 | **tor 22. 12. 8:30** | personal | **#4 Year one, honestly** — prvo leto podjetja: kaj bi naredil drugače | LinkedIn | osnutek tor 15. 12. |

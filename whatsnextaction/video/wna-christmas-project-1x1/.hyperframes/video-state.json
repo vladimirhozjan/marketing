@@ -1,0 +1,147 @@
+{
+  "version": 1,
+  "historyId": "5db042d6-8657-4713-a0d6-485a186a3cab",
+  "currentRevision": "f32c60f7-8f6f-444f-87d9-6e205d95c012",
+  "pendingChanges": false,
+  "files": {
+    "assets/Inter-Bold.ttf": {
+      "hash": "288316099b1e0a47a4716d159098005eef7c0066921f34e3200393dbdb01947f",
+      "content": "/Users/vladimirhozjan/.cache/hyperframes/history/5db042d6-8657-4713-a0d6-485a186a3cab/blobs/28/288316099b1e0a47a4716d159098005eef7c0066921f34e3200393dbdb01947f"
+    },
+    "assets/Inter-SemiBold.ttf": {
+      "hash": "78a843fade9d4612a5567302fb595b56976eb5fcebf4fea5a5912d638bafcde3",
+      "content": "/Users/vladimirhozjan/.cache/hyperframes/history/5db042d6-8657-4713-a0d6-485a186a3cab/blobs/78/78a843fade9d4612a5567302fb595b56976eb5fcebf4fea5a5912d638bafcde3"
+    },
+    "assets/Montserrat.ttf": {
+      "hash": "498dc34d0fa45288e0ac5345bd385c98bf81c56ee70209aacfb4a22a6510697c",
+      "content": "/Users/vladimirhozjan/.cache/hyperframes/history/5db042d6-8657-4713-a0d6-485a186a3cab/blobs/49/498dc34d0fa45288e0ac5345bd385c98bf81c56ee70209aacfb4a22a6510697c"
+    },
+    "assets/logo.png": {
+      "hash": "a81c8cfeb42412bff271950db6341188a8783dfbabf8acefafffd88d4e4cd39b",
+      "content": "/Users/vladimirhozjan/.cache/hyperframes/history/5db042d6-8657-4713-a0d6-485a186a3cab/blobs/a8/a81c8cfeb42412bff271950db6341188a8783dfbabf8acefafffd88d4e4cd39b"
+    },
+    "assets/ui.mp4": {
+      "hash": "452be2960772c9ef47b2150ce313faaba1fc1b142752e7908f0485331033209a",
+      "content": "/Users/vladimirhozjan/.cache/hyperframes/history/5db042d6-8657-4713-a0d6-485a186a3cab/blobs/45/452be2960772c9ef47b2150ce313faaba1fc1b142752e7908f0485331033209a"
+    },
+    "hyperframes.json": {
+      "hash": "cf5ad958fecbf8718e343cdaa86feeb4965cdf81ecccd345dda62a4472c9eb4f",
+      "content": "/Users/vladimirhozjan/.cache/hyperframes/history/5db042d6-8657-4713-a0d6-485a186a3cab/blobs/cf/cf5ad958fecbf8718e343cdaa86feeb4965cdf81ecccd345dda62a4472c9eb4f"
+    },
+    "index.html": {
+      "hash": "63235a1385bd361a699da9ca42de260e06e52b81dc2620e102e3711b0bbe4ed1",
+      "content": "/Users/vladimirhozjan/.cache/hyperframes/history/5db042d6-8657-4713-a0d6-485a186a3cab/blobs/63/63235a1385bd361a699da9ca42de260e06e52b81dc2620e102e3711b0bbe4ed1"
+    },
+    "package.json": {
+      "hash": "074becc676c8c2e0dd996937024c715df537a5918ff095860acf635b5280932d",
+      "content": "/Users/vladimirhozjan/.cache/hyperframes/history/5db042d6-8657-4713-a0d6-485a186a3cab/blobs/07/074becc676c8c2e0dd996937024c715df537a5918ff095860acf635b5280932d"
+    },
+    "assets/h10.mp4": {
+      "hash": "9da576a0c3e13520b1716c6725fa304d9687227fe1d9119761138917747877fa",
+      "content": "/Users/vladimirhozjan/.cache/hyperframes/history/5db042d6-8657-4713-a0d6-485a186a3cab/blobs/9d/9da576a0c3e13520b1716c6725fa304d9687227fe1d9119761138917747877fa"
+    },
+    "assets/music.wav": {
+      "hash": "c1c94d3327f60145db32b730bed71be1651cd73a0d752b051edeb219dc058b9b",
+      "content": "/Users/vladimirhozjan/.cache/hyperframes/history/5db042d6-8657-4713-a0d6-485a186a3cab/blobs/c1/c1c94d3327f60145db32b730bed71be1651cd73a0d752b051edeb219dc058b9b"
+    },
+    "assets/vo.wav": {
+      "hash": "3d0ed383f2ed5bb6087fa93a0d6106a355f23843c7662d4f98d70cf1ce9d1060",
+      "content": "/Users/vladimirhozjan/.cache/hyperframes/history/5db042d6-8657-4713-a0d6-485a186a3cab/blobs/3d/3d0ed383f2ed5bb6087fa93a0d6106a355f23843c7662d4f98d70cf1ce9d1060"
+    }
+  },
+  "revisions": {
+    "f882629d-b842-47dd-8063-4b484a486653": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795766089989,
+      "endedAt": 1795766089990,
+      "files": {
+        "assets/ui.mp4": {
+          "before": "/Users/vladimirhozjan/.cache/hyperframes/history/5db042d6-8657-4713-a0d6-485a186a3cab/blobs/bb/bbc5ea8478f998980761cdadf66d9eab710717ceecf645b29435ad32edd203dd",
+          "after": "/Users/vladimirhozjan/.cache/hyperframes/history/5db042d6-8657-4713-a0d6-485a186a3cab/blobs/d7/d708670157d12aaa6b1a5d84559111a551a8ffab425379dd32b61d1db1a08f6a"
+        }
+      }
+    },
+    "f32c60f7-8f6f-444f-87d9-6e205d95c012": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795766142609,
+      "endedAt": 1795766142610,
+      "files": {
+        "assets/ui.mp4": {
+          "before": "/Users/vladimirhozjan/.cache/hyperframes/history/5db042d6-8657-4713-a0d6-485a186a3cab/blobs/d7/d708670157d12aaa6b1a5d84559111a551a8ffab425379dd32b61d1db1a08f6a",
+          "after": "/Users/vladimirhozjan/.cache/hyperframes/history/5db042d6-8657-4713-a0d6-485a186a3cab/blobs/45/452be2960772c9ef47b2150ce313faaba1fc1b142752e7908f0485331033209a"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": {
+      "revision": null,
+      "id": "2b8bddc5-9cd5-41bd-83de-e05792810958"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "id": "2b8bddc5-9cd5-41bd-83de-e05792810958",
+        "scope": "project",
+        "report": "/Users/vladimirhozjan/Documents/marketing/whatsnextaction/video/wna-christmas-project-1x1/.hyperframes/artifacts/checks/2b8bddc5-9cd5-41bd-83de-e05792810958.json",
+        "metadata": {
+          "ok": true,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1795765985122,
+        "contentHash": "2361ff6234f2ae81b88d067f92e20fac06fc0255293cb5c89e6321053e3058c1",
+        "revision": null,
+        "inputFingerprint": "523b6ede3d851fbf13bd5e93c78b9240cfd81199903962bb293461c8e0070600",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "0aafca81-3351-4b79-b27b-abe1a2efe892",
+      "completedAt": 1795766154005,
+      "output": "/Users/vladimirhozjan/Documents/marketing/whatsnextaction/video/wna-christmas-project-1x1.mp4",
+      "status": "completed",
+      "revision": "f32c60f7-8f6f-444f-87d9-6e205d95c012"
+    },
+    "retainedRevisions": [
+      "f32c60f7-8f6f-444f-87d9-6e205d95c012",
+      "f882629d-b842-47dd-8063-4b484a486653"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}
