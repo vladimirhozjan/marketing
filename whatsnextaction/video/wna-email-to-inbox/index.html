@@ -81,8 +81,8 @@
       <div class="layer" id="phone-layer">
         <div id="phone" data-layout-allow-overflow>
           <div id="screen">
-            <div id="ph">em-01-forward<br>Mail · Ski trip form</div>
 
+            <video id="ui" class="clip" src="assets/ui.mp4" muted playsinline data-start="0" data-duration="12.9" data-track-index="1"></video>
           </div>
         </div>
         <div class="caps" id="cap-ui">
@@ -114,10 +114,6 @@
       const tl = gsap.timeline({ paused: true });
 
       tl.set("#phone-layer", { opacity: 1 }, 0);
-      const ph = document.getElementById("ph");
-      tl.call(() => { ph.innerHTML = "em-01-forward<br>Mail · Ski trip form"; }, null, 0.0);
-      tl.call(() => { ph.innerHTML = "em-02-inbox<br>WNA Inbox · new item"; }, null, 6.4);
-      tl.call(() => { ph.innerHTML = "em-03-archive<br>Mail · archived"; }, null, 10.0);
       tl.fromTo("#h9", { opacity: 0 }, { opacity: 1, duration: 0.35, ease: "power1.out", immediateRender: false }, 12.5);
       tl.fromTo("#h9", { scale: 1.02 }, { scale: 1.08, duration: 3.5, ease: "none", immediateRender: false }, 12.5);
       tl.set("#phone-layer", { opacity: 0 }, 12.9);

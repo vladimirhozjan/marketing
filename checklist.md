@@ -1,4 +1,30 @@
-# Checklista (stanje: ponedeljek 30. 11. 2026)
+# Checklista (stanje: ponedeljek 7. 12. 2026)
+
+## Danes, pon 7. 12.
+- [x] Analitika #8 dan 3 (Claude, Chrome) → WNA plan pogl. 11: TikTok 252 (1,91 s) · IG 30 · YT 34 · LinkedIn QF 11 (3 ogledi, 1 klik) · admin ni prebran
+- [ ] Revizija po 8 tednih s tedensko tabelo (WNA plan pogl. 11), skupaj z Vladimirjem
+  - [x] Platforme: vse štiri ostanejo (✅ Vladimir)
+  - [x] Reddit v polnem obsegu za novoletni val (✅ Vladimir)
+  - [x] Druge skupine, newsletterji in platforme za zagon na spisek v `whatsnextaction/registri-in-skupine.md`; mame in ADHD ne (✅ Vladimir)
+- [ ] Reddit (Vladimir, ta teden): račun, pridruži se r/productivity, r/getdisciplined, r/ClaudeAI, r/mcp, preberi pravila o samopromociji, prvi 2–3 komentarji; nato 2–3 na teden
+- [x] Scenarij #9 AI asistent 📝 (Claude) → `whatsnextaction/objave/2026-12-11-video-ai-assistant.md`; potrditev tor 8. 12. (Vladimir, točke 1–6)
+- [ ] ~~QubForge #3: besedilo, meseci, slika~~ → tor 8. 12. (✅ Vladimir: "bova jutri"); objava ob 8:30 zato ne gre, nov čas ⬜
+
+## Danes, pet 4. 12.
+- [x] #8 posnetki em-01..03 (Vladimir)
+- [x] #8 montaža 9:16 + 1:1 (Claude)
+- [x] #8 objava na vseh štirih (Vladimir, pet 4. 12.): LinkedIn QF https://www.linkedin.com/posts/qubforge_productivity-emailmanagement-mentalload-activity-7534567708663906304-0RnT · IG https://www.instagram.com/p/DghhFyOq-Pn/ · TikTok https://www.tiktok.com/@whatsnextaction/video/7715398028609293590 · YT https://youtube.com/shorts/KWbRDD6R3XE
+- [x] What's new november poslan (Vladimir, pet 4. 12.), Android "any day now" brez povezave
+- [ ] QubForge #3 "From idea to product": smer ✅ (Vladimir, pet 4. 12.); nadaljevanje pon 7. 12. (besedilo, meseci, slika), objava tor 8. 12. 8:30 → `qubforge/objave/2026-12-08-objava-linkedin.md`
+- [ ] Pon 7. 12.: analitika #8 dan 3 (Claude, Chrome) in revizija po 8 tednih s tedensko tabelo (WNA plan pogl. 11), skupaj z Vladimirjem
+
+## Danes, čet 3. 12.
+- [x] `/mcp` wna-demo (Vladimir); demo Inbox pripravljen (Claude): "Testni projekt" v Trash, 2 elementa (plumber, Mia). Naslov Email to Inbox prek MCP ni viden: preveri Vladimir
+- [x] #8 demo nabiralnik + 4 maili (Vladimir) · ~~UI posnetki~~ → pet 4. 12.
+- [x] ~~#8 montaža~~ → pet 4. 12.
+- [ ] QubForge #3 How we build: osnutek (Claude, zamuda: bil za tor 1. 12.), potrditev (Vladimir), objava tor 8. 12.
+- [x] Analitika prebrana v Chromu (Claude, pet 4. 12.): #7 Christmas dan 4 → WNA plan pogl. 11 (TikTok 279, IG 24, YT 10, LinkedIn QF 20; ⚠ TikTok opis se začne z "wna-chris…", popravi Vladimir) · personal #3 dan 10 → personal plan pogl. 6 (952 prikazov, 22 reakcij, 1 komentar, 2,5 %) · QF #2 končno → QF plan pogl. 6 (74 prikazov, 2 klika, 2 reakciji, 1 repost)
+- [ ] What's new: Google Play? Rezervni rok pet 4. 12. brez Androida
 
 ## Danes, pon 30. 11.
 - [x] #7 pregled ✅ (Vladimir, 30. 11.)

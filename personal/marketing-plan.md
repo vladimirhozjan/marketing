@@ -76,3 +76,18 @@ Primerjava: objava "Goodbye NiceHash" (2025) 4.753 prikazov, 73 reakcij, 18 kome
 | Stopnja angažiranosti | 29 / 1.085 = 2,7 % | 4,7 % |
 
 Demografija (vrh): Software Development 31 %, Ljubljana 22 %, Software Engineer 15 %, Entry 32 %, podjetja 51–200 21 %. 📝 Opažanje: #2 doseže več ljudi, večinoma izven mreže in iz razvoja (tema zadene stroko), a manj reakcij na prikaz kot osebna novica #1; sledilcev ne prinese nobena.
+
+### Objava #3 "Speed is no longer my problem. Focus is." (tor 24. 11.) — stanje dan 10 (pet 4. 12. 2026, LinkedIn Post analytics)
+| Metrika | #3 (dan 10) | #2 (dan 3) |
+|---|---|---|
+| Prikazi | 952 | 1.085 |
+| Doseženi člani | 654 | 708 |
+| V mreži / izven mreže | 24 % / 76 % | 21 % / 79 % |
+| Reakcije | 22 | 23 |
+| Komentarji | 1 | 4 |
+| Reposti / shranjeno / poslano | 0 / 1 / 0 | 0 / 2 / 0 |
+| Ogledi profila iz objave | 9 | 13 |
+| Novi sledilci iz objave | 0 | 0 |
+| Stopnja angažiranosti | 24 / 952 = 2,5 % | 2,7 % |
+
+Demografija (vrh): Entry 33 %, Ljubljana 28 %, Software Development 23 %, podjetja 51–200 18 %, Software Engineer 12 %, NiceHash 3 %. 📝 Opažanje: #3 je skoraj enaka #2 (doseg ~1.000, 2,5 % angažiranost, večinoma izven mreže iz razvoja); po 10 dneh manj prikazov kot #2 po 3 dneh. Tretja zaporedna objava brez novih sledilcev.

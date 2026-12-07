@@ -1,13 +1,13 @@
 # WNA · Video #8 Email to Inbox
 
-- Kanal: persona A → **LinkedIn QubForge (1:1)** in **Instagram Reels (9:16)** (koledar).
-- Datum: **pet 4. 12. 2026** (LinkedIn QF 9:00–10:00, IG 17:00–18:00).
+- Kanal: ✅ (Vladimir, pet 4. 12.) vse štiri → **LinkedIn QubForge (1:1)**, **Instagram Reels (9:16)**, **YouTube Shorts**, **TikTok** (koledar je imel samo LinkedIn + IG).
+- Datum: **pet 4. 12. 2026** (LinkedIn QF 9:00–10:00, IG, Shorts in TikTok 17:00–18:00).
 - Cikel: pon 30. 11. scenarij (jaz) → **tor 1. 12. potrditev (ti)** → tor Julian, glasba, predloga, demo račun (jaz) → **sre 2. 12. UI posnetki (ti)** → čet montaža (jaz) → pet dopoldne pregled (ti) → pet 4. 12. objava (ti).
 - Tema (koledar): Email to Inbox, prvi video s Pro razlogom. *"Forward the email. Forget the email. It's in your Inbox."*
 - Vizual: ✅ pravi UI na **iPhonu** (aplikacija Mail → posreduj → aplikacija WNA, Inbox) + 3D prizor H11 + zaključna kartica.
 - Sporočilo: 1 "vse iz glave" → tagline *Get it out of your head.*
 - Dolžina: okoli 20 s
-- Status: ✅ scenarij potrjen (Vladimir, pon 30. 11., točke 1–6)
+- Status: ✅ scenarij potrjen (Vladimir, pon 30. 11., točke 1–6); montaža ✅ (Vladimir, pet 4. 12.); ✅ objavljeno pet 4. 12. (Vladimir): LinkedIn QF https://www.linkedin.com/posts/qubforge_productivity-emailmanagement-mentalload-activity-7534567708663906304-0RnT · IG https://www.instagram.com/p/DghhFyOq-Pn/ · TikTok https://www.tiktok.com/@whatsnextaction/video/7715398028609293590 · YT https://youtube.com/shorts/KWbRDD6R3XE
 
 Pravila: brez "GTD" v govoru; brez "AI-powered"; brez pomišljajev; vsak stavek naracije ima napis na zaslonu; oznaka AI ✅ samo Instagram; samodejni podnapisi nikjer; brez primerjave z drugimi aplikacijami. Mirna verzija UI ✅: brez tipk, bliskov in približkov, UI 1,5–2×, rezi samo na mirujočih zaslonih.
 
@@ -96,6 +96,8 @@ Rezerve: R1 hook *"How many of your emails are really tasks?"*; R2 za stavek 5 *
 > Forward the email to your WhatsNextAction address. It lands in your Inbox with the attachment, ready for its next step. Then archive the email.
 >
 > Email to Inbox comes with Pro. Start free at whatsnextaction.com
+>
+> #productivity #emailmanagement #mentalload
 
 **Instagram Reels** (oznaka AI ✅)
 
@@ -103,6 +105,18 @@ Rezerve: R1 hook *"How many of your emails are really tasks?"*; R2 za stavek 5 *
 > Forward it to WhatsNextAction. It lands in your Inbox, attachment and all.
 > Email to Inbox comes with Pro. Start free at whatsnextaction.com (link in bio)
 > #emailoverload #productivity #mentalload #workingmom #inboxzero
+
+**TikTok** (brez oznake AI)
+
+> Half your to-do list is hiding in your email. 📩
+> Forward it to WhatsNextAction. It lands in your Inbox, attachment and all.
+> Email to Inbox comes with Pro. Start free at whatsnextaction.com (link in bio)
+> #emailoverload #productivity #mentalload #todolist #inboxzero
+
+**YouTube Shorts**
+
+- Naslov: *Turn emails into tasks in one forward*
+- Opis: *Half your to-do list is hiding in your email. Forward it to WhatsNextAction and it lands in your Inbox, attachment and all. Email to Inbox comes with Pro. Start free at whatsnextaction.com* · #emailoverload #productivity #shorts
 
 ---
 
@@ -146,3 +160,9 @@ V `video/higgsfield/3d/`: `H11-3d-1/2/3.png`, pregled `H11-pregled.jpg` (prvi le
 - Časovnica: UI 0–12,6 · H11 12,6–15,8 · kartica 15,8–22,0.
 - Julian: j1 0,05 · j2 3,2 · j3 6,4 · j4 10,0 · j5 13,0 · j6 16,1.
 - ⬜ Po snemanju (sre): `cut_ui.py`.
+
+### Posnetki in montaža ✅ (pet 4. 12.)
+
+- Posnetki ✅ (Vladimir, pet 4. 12., native aplikacija, demo Gmail Alex Carter, maili uvoženi iz `email-to-inbox/demo/import/Demo.mbox`): `raw/em-01-forward.mp4`, `em-02-inbox.mp4`, `em-03-archive.mp4`.
+- Rez `wna-email-to-inbox/cut_ui.py`: predlogi stikov s polnim naslovom WNA in tujim stikom izrezani; nov element se v Inboxu pojavi kot tretji (spodaj), ne na vrhu.
+- Montaža 📝 (Claude): `video/wna-email-to-inbox-9x16.mp4` (IG) in `video/wna-email-to-inbox-1x1.mp4` (LinkedIn QF), 22 s; naslovnica `wna-email-to-inbox-cover-9x16.jpg`, sličica `wna-email-to-inbox-thumbnail-1x1.jpg` (kader 2,95 s, cel hook). ✅ pregled (Vladimir)

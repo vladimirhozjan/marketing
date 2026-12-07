@@ -57,7 +57,7 @@ L9 = dict(
 # 1:1 as #3-#6: captions left, phone right; the 3D frame keeps the face (top third of the 9:16 shot)
 L1 = dict(
     W=1080, H=1080,
-    cap_ui="left:40px;width:520px;top:250px;height:480px;", cap_ui_fs=76,
+    cap_ui="left:40px;width:520px;top:250px;height:480px;", cap_ui_fs=64,  # 64: "WhatsNextAction." fits 520 px
     cap_full="left:50px;right:50px;top:740px;height:280px;", cap_full_fs=84,
     phone="left:585px;top:50px;width:460px;height:971px;", radius=56,
     card_logo=170, card_title_fs=70, card_url_fs=50, card_next_fs=34,

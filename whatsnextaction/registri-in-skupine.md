@@ -16,9 +16,12 @@
 | po združitvi orodij ✅ (združeno 19. 11.) | **Claude Connectors Directory** · **ChatGPT apps** · awesome-remote-mcp-servers | ⬜ |
 | konec nov / dec | **Google Play** (✅ do konca nov) · **App Store** (FEAT-108) · zagonski teden: video, QF, mail · personal članek začetek dec (✅ D4) | ⬜ |
 | december | AlternativeTo · SaaSHub · Capterra · G2 · There's An AI For That · Futurepedia · Toolify | ⬜ |
-| od zdaj, vrh okoli novega leta | Reddit: r/ClaudeAI, r/mcp, r/productivity, r/getdisciplined; r/gtd enkrat (prva omemba WNA po reviziji 7. 12.) | ⬜ |
+| od zdaj, vrh okoli novega leta | Reddit: r/ClaudeAI, r/mcp, r/productivity, r/getdisciplined; r/gtd enkrat (prva omemba WNA po reviziji 7. 12.) | ✅ v polnem obsegu (Vladimir, 7. 12.); r/gtd ⬜ |
+| od zdaj, vrh okoli novega leta (✅ Vladimir, 7. 12.) | **Skupine poleg Reddita:** Discord Productivity Cafe · Knowledge Workers Forum (Discourse) · Slack Productivity Geeks, The Productivity Shop, Switch · Lemmy c/productivity · uradni Claude Discord (kanal za predstavitev projektov) · Model Context Protocol Discord · r/claudecode Discord; enako pravilo kot Reddit: najprej pomoč, omemba WNA okoli novega leta po pravilih skupine | ⬜ |
+| december (✅ Vladimir, 7. 12.) | **Newsletterji** (ena oddaja): Apptisan (obrazec) · Keep Productive Toolkits · Productive Stack | ⬜ |
+| teden Product Hunta (✅ Vladimir, 7. 12.) | **Platforme za zagon:** Peerlist Launchpad · Microlaunch · Uneed · Fazier (pri zadnjih dveh preveri brezplačne pogoje) | ⬜ |
 | **tor 5. 1. 2027** | **Product Hunt** ✅ (letni Pro −50 %, D5) · Show HN · Indie Hackers | ✅ datum |
-| ne | X ✅ · plačani oglasi ✅ · Facebook GTD skupine · GTD Connect | ✅ |
+| ne | X ✅ · plačani oglasi ✅ · Facebook GTD skupine · GTD Connect · skupnosti mam in ADHD (✅ Vladimir, 7. 12.) · študijski Discordi (Study Together) | ✅ |
 
 ## Kaj WNA že izpolnjuje in kaj manjka
 
@@ -179,7 +182,7 @@ Tvoj osebni račun, ne WNA. Prvih nekaj tednov samo pomoč, brez povezav.
 2. Pridruži se: **r/ClaudeAI**, **r/mcp**, **r/productivity**, **r/getdisciplined**.
 3. V vsaki preberi pravila (desni stolpec), posebej o samopromociji; zapiši, ali imajo tedensko nit za promocijo.
 4. Napiši 2–3 koristne komentarje (npr. kako nehaš pozabljati stvari, kako uporabljaš Claude za opravila), brez omembe WNA.
-5. Ritem do novega leta: 2–3 komentarji na teden. Prva omemba WNA ⬜ po reviziji 7. 12.
+5. Ritem do novega leta: 2–3 komentarji na teden. Prva omemba WNA ✅ (Vladimir, 7. 12.) okoli novega leta, v vsaki skupini po njenih pravilih (tedenska nit za promocijo, kjer obstaja).
 
 ---
 

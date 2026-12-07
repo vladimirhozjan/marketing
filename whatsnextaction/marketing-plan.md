@@ -120,12 +120,12 @@ Ni definirano. 📝 Predlog Claude: pravi KPI se postavijo po januarskem vrhu (k
 | **Instagram Reels** | doseg + vizitka produkta | ista datoteka; profil s highlights |
 | **LinkedIn** | pretvorba v Pro/Team | WNA videi gredo na stran QubForge (od Capture 16. 10.); ni ločene WNA strani; Vladimirjev osebni profil WNA ne prodaja |
 
-**Nabor po objavi ✅:** en video tedensko, nabor platform zožan glede na to, komu je objava namenjena — ne vse povsod. (📝 A → LinkedIn + Instagram; B → TikTok + Shorts + Instagram; oba → vse štiri.)
+**Nabor po objavi ✅:** en video tedensko, nabor platform zožan glede na to, komu je objava namenjena — ne vse povsod. (📝 A → LinkedIn + Instagram; B → TikTok + Shorts + Instagram; oba → vse štiri.) **Revizija 7. 12. ✅ (Vladimir):** nič ne zožamo, vsi videi gredo na vse štiri; zožanje prihrani le nekaj minut objave, TikTok nosi ~¾ dosega.
 
 ### Sekundarno (samo ob zagonih) 📝
 Product Hunt (ob native zagonu).
 
-**Reddit ✅ ne (Vladimir, 9. 10.):** r/gtd so GTD veterani (ni ciljna skupina), r/productivity in FB skupine brišejo promocijo, nov račun zahteva tedne sodelovanja. Ponovno pretehtati pri reviziji 7. 12.
+**Reddit ✅ ne (Vladimir, 9. 10.):** r/gtd so GTD veterani (ni ciljna skupina), r/productivity in FB skupine brišejo promocijo, nov račun zahteva tedne sodelovanja. Ponovno pretehtati pri reviziji 7. 12. **Revizija 7. 12. ✅ (Vladimir): Reddit da, v polnem obsegu** za novoletni val: r/productivity, r/getdisciplined, r/ClaudeAI, r/mcp; osebni račun, do novega leta 2–3 koristni komentarji na teden brez omembe WNA, prva omemba WNA okoli novega leta (koraki v `registri-in-skupine.md` pogl. 7).
 
 **Izpuščeno namenoma:** X, Reddit, Facebook skupine, Threads, Bluesky, Pinterest, Snapchat.
 
@@ -203,8 +203,12 @@ Product Hunt (ob native zagonu).
 | #4 Waiting For (6./7. 11.) | 800 | 43 | 19 | 27 | 24 |
 | #5 Context tags (13. 11.) | 723 | 42 | 42 | 33 | 33 (+9, vsi nepotrjeni; pravih +0) |
 | #6 Weekly Review (20. 11.) | 738 | 28 | 24 | 51 | 40 (+7: 2 naša review računa, 1 nepotrjen, 4 potrjeni; vir videov 0) |
+| #7 Christmas project (pon 30. 11.; prebrano pet 4. 12., dan 4) | 279 | 24 | 10 | 20 (5 ogledov, 1 klik, 1 reakcija) | ni prebrano |
+| #8 Email to Inbox (pet 4. 12.; prebrano pon 7. 12., dan 3) | 252 | 30 | 34 | 11 (3 ogledi, 1 klik, 1 reakcija) | ni prebrano |
 
-Povprečen ogled na TikToku: 6,6 s → 1,8 s → 1,5 s → 1,6 s → 1,4 s → 1,3 s → 1,39 s. #4: TikTok, IG in YouTube objavljeni sob 7. 11., prebrano na dan 2.
+Povprečen ogled na TikToku: 6,6 s → 1,8 s → 1,5 s → 1,6 s → 1,4 s → 1,3 s → 1,39 s → 1,36 s → 1,91 s.
+- #8 (pon 7. 12., Claude): TikTok 252 (8 min 43 s skupaj, 1,91 s, 0,4 % do konca, 4 všečki, 0 sledilcev, For You 98,2 %; večina odide pri 0:01) · IG 30 ogledov, 12 gledalcev (57,1 % nesledilci), 3 všečki, 0 shranjenih, deljenj · YT 34, 1 všeček, 24,2 % nadaljevanje ogleda, 0 naročnikov; zadnjih 48 h 3 (2 iz iskanja) · LinkedIn QF 11 prikazov, 3 ogledi, 1 klik, 1 reakcija, 18,2 % angažiranost; stran 30 dni 301 prikazov (+24,4 %), 8 reakcij, 1 repost. 📝 TikTok spet v petek, a pod ravnjo ~730–800 iz #3–#6; najdaljši povprečni ogled od Capture (1,91 s). YT najboljši od #5. LinkedIn QF najnižji doslej.
+- #7 (pet 4. 12., Claude): TikTok 279 (6 min 26 s skupaj, 1,36 s, 0 % do konca, 1 všeček, 0 sledilcev, For You 98,9 %; vsi ogledi prvi dan) · IG 24 ogledov, 14 gledalcev (66,7 % nesledilci), 2 všečka, 0 sledilcev · YT 10, 2 všečka, 33,3 % nadaljevanje ogleda, 0 naročnikov · LinkedIn QF 20 prikazov, 10 % angažiranost. 📝 Najslabši TikTok doslej (prej ~730–800): objava v ponedeljek namesto v petek. ⚠ Opis na TikToku se začne z "wna-chrisChristmas is a month away…" (pomotoma prilepljen del imena datoteke); popravi Vladimir v TikTok Studiu. #4: TikTok, IG in YouTube objavljeni sob 7. 11., prebrano na dan 2.
 
 ### Zagon "It's out": dan 1 (pet 9. 10. 2026, ~8 h po objavi; prebrano prek Claude in Chrome)
 | Kanal | Metrika | Vrednost |
