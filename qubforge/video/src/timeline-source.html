@@ -1,0 +1,124 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!--
+  QubForge #3 "From idea to product": slika za LinkedIn (statična, element #c).
+  Parametri: ?w=1200&h=1200&m=4,5,3,1&hi=2   (m = meseci po fazah, hi = indeks poudarjene faze)
+  Izris: odpri v Chromiumu, počakaj window.READY, shrani element #c.
+  logo-mark.png (prosojen logotip) nastane iz cover-source.html: ctx.clearRect(0,0,W,H); drawLogo(0,1,0,-1); cv.toDataURL()
+  pri ?w=800&h=800&logo=360&cx=400&cy=400.
+-->
+<style>
+@font-face{font-family:Inter;src:url(fonts/inter/extras/ttf/Inter-Bold.ttf);font-weight:700}
+@font-face{font-family:Inter;src:url(fonts/inter/extras/ttf/Inter-SemiBold.ttf);font-weight:600}
+@font-face{font-family:Inter;src:url(fonts/inter/extras/ttf/Inter-Medium.ttf);font-weight:500}
+@font-face{font-family:Inter;src:url(fonts/inter/extras/ttf/Inter-Regular.ttf);font-weight:400}
+:root{
+  --bg:#0A0E1A; --cyan:#00D4FF; --purple:#8B5CF6;
+  --ink:#FFFFFF; --ink-2:rgba(255,255,255,.72); --ink-3:rgba(255,255,255,.52);
+  --mute:#5E6883;            /* de-emphasis mark, 3:1 proti ozadju */
+  --hair:rgba(255,255,255,.10);
+}
+html,body{margin:0;background:var(--bg)}
+#c{position:relative;overflow:hidden;box-sizing:border-box;background:var(--bg);
+   font-family:Inter,sans-serif;color:var(--ink);
+   display:flex;flex-direction:column;justify-content:space-between}
+#c::before{content:"";position:absolute;inset:0;pointer-events:none;
+   background:
+     radial-gradient(60% 45% at 8% 0%, rgba(0,212,255,.10), transparent 70%),
+     radial-gradient(55% 45% at 100% 100%, rgba(139,92,246,.13), transparent 70%)}
+#c > *{position:relative}
+.eyebrow{font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3)}
+h1{margin:0;font-weight:700;letter-spacing:-.025em;line-height:1.04}
+.rows{display:flex;flex-direction:column}
+.row .name{font-weight:600;color:var(--ink-2)}
+.row .bar{display:flex;align-items:center}
+.row .blk{background:var(--mute);flex:none}
+.row .val{font-weight:600;color:var(--ink-2);white-space:nowrap}
+.row.hi .name,.row.hi .val{color:var(--ink);font-weight:700}
+.cap{font-weight:600;line-height:1.28;letter-spacing:-.01em}
+.cap .a{color:var(--ink-3)} .cap .b{color:var(--ink)}
+.foot{display:flex;align-items:center;justify-content:space-between;border-top:2px solid var(--hair)}
+.brand{display:flex;align-items:center}
+.brand .mark{position:relative;flex:none}
+.brand .mark img{position:absolute;display:block}
+.brand .word{font-weight:700;letter-spacing:-.02em}
+.brand .word .q{background:linear-gradient(90deg,var(--cyan),var(--purple));-webkit-background-clip:text;background-clip:text;color:transparent}
+.url{font-weight:500;color:var(--ink-3)}
+</style></head>
+<body>
+<div id="c">
+  <header>
+    <div class="eyebrow">WhatsNextAction · from idea to product</div>
+    <h1 id="title"></h1>
+  </header>
+  <section class="rows" id="rows"></section>
+  <div class="cap"><span class="a">Two native apps took one month.</span><br><span class="b">Getting paid legally took three.</span></div>
+  <footer class="foot">
+    <div class="brand"><div class="mark"><img src="logo-mark.png" alt=""></div><div class="word"><span class="q">Qub</span>Forge</div></div>
+    <div class="url">qubforge.com</div>
+  </footer>
+</div>
+<script>
+const q = new URLSearchParams(location.search);
+const W = +q.get('w') || 1200, H = +q.get('h') || 1200;
+const M = (q.get('m') || '4,5,3,1').split(',').map(Number);
+const HI = q.has('hi') ? +q.get('hi') : 2;
+const NAMES = ['Foundations', 'The core', 'Money and tax', 'Mobile'];
+const WORDS = {10:'Ten',11:'Eleven',12:'Twelve',13:'Thirteen',14:'Fourteen',15:'Fifteen',16:'Sixteen'};
+const u = W / 1200;                         // vse mere so v enotah platna 1200
+const px = v => (v * u) + 'px';
+const c = document.getElementById('c');
+c.style.width = px(1200); c.style.height = H + 'px'; c.style.padding = `${px(92)} ${px(96)} ${px(64)}`;
+
+const total = M.reduce((a, b) => a + b, 0);
+document.getElementById('title').innerHTML = `${WORDS[total] || total} months,<br>four stages.`;
+document.querySelector('.eyebrow').style.fontSize = px(25);
+document.querySelector('.eyebrow').style.marginBottom = px(26);
+document.getElementById('title').style.fontSize = px(84);
+
+// pasovi: en blok = en mesec, skupna leva osnovnica, vrednost ob koncu pasu
+const GAP = 8, BH = 44, VALW = 190, track = 1200 - 2 * 96;
+const maxM = Math.max(...M);
+const BW = Math.floor((track - VALW - GAP * (maxM - 1)) / maxM);
+const rows = document.getElementById('rows');
+rows.style.gap = px(34);
+M.forEach((m, i) => {
+  const row = document.createElement('div'); row.className = 'row' + (i === HI ? ' hi' : '');
+  const name = document.createElement('div'); name.className = 'name'; name.textContent = NAMES[i];
+  name.style.fontSize = px(36); name.style.marginBottom = px(14);
+  const bar = document.createElement('div'); bar.className = 'bar'; bar.style.gap = px(GAP);
+  const barW = m * BW + (m - 1) * GAP;
+  for (let j = 0; j < m; j++) {
+    const b = document.createElement('div'); b.className = 'blk';
+    b.style.width = px(BW); b.style.height = px(BH); b.style.borderRadius = px(7);
+    if (i === HI) {                           // en gradient čez cel poudarjeni pas
+      b.style.background = `linear-gradient(90deg,#00D4FF,#8B5CF6)`;
+      b.style.backgroundSize = `${px(barW)} 100%`;
+      b.style.backgroundPosition = `-${px(j * (BW + GAP))} 0`;
+      b.style.backgroundRepeat = 'no-repeat';
+    }
+    bar.appendChild(b);
+  }
+  const val = document.createElement('div'); val.className = 'val';
+  val.textContent = m + (m === 1 ? ' month' : ' months');
+  val.style.fontSize = px(34); val.style.marginLeft = px(16);
+  bar.appendChild(val);
+  row.append(name, bar); rows.appendChild(row);
+});
+
+document.querySelector('.cap').style.fontSize = px(40);
+const foot = document.querySelector('.foot'); foot.style.paddingTop = px(30);
+const mark = document.querySelector('.brand .mark'), img = mark.querySelector('img');
+const MS = 60;                               // višina znaka v footerju; v PNG je znak 360/800 višine
+mark.style.width = px(MS * 32 / 24); mark.style.height = px(MS); mark.style.marginRight = px(18);
+const IS = MS * 800 / 360;
+img.style.width = px(IS); img.style.height = px(IS);
+img.style.left = px((MS * 32 / 24 - IS) / 2); img.style.top = px((MS - IS) / 2);
+document.querySelector('.brand .word').style.fontSize = px(44);
+document.querySelector('.url').style.fontSize = px(28);
+
+Promise.all([document.fonts.load('700 40px Inter'), document.fonts.load('600 40px Inter'), document.fonts.load('500 40px Inter'),
+             img.decode().catch(() => {})])
+  .then(() => document.fonts.ready).then(() => { window.READY = true; });
+</script>
+</body></html>

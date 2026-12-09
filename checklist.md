@@ -1,8 +1,27 @@
-# Checklista (stanje: ponedeljek 7. 12. 2026)
+# Checklista (stanje: sreda 9. 12. 2026)
+
+## Danes, sre 9. 12.
+- [x] QubForge #3 "From idea to product" objavljen s sliko časovnice (Vladimir, sre 9. 12. ob 10:14): https://www.linkedin.com/posts/qubforge_in-europe-a-small-company-meets-the-paperwork-activity-7536357610447511552-vZFN
+- [x] QubForge #3: alineja "Two native apps took one month." popravljena v objavi (Vladimir, sre 9. 12.)
+- [x] QubForge #3: delitev s profila (Vladimir, sre 9. 12.)
+- [x] Potrditev scenarija #9 AI asistent ✅ (Vladimir, sre 9. 12.: točke 1–6, kot predlagano) → `whatsnextaction/objave/2026-12-11-video-ai-assistant.md`
+- [x] #9 Julian (Whisper ✅), glasba, predloga 9:16 + 1:1 (check ✅) (Claude, sre 9. 12.)
+- [x] #9 H12: ključni kader ✅ H12-3d-2 in video 2 ✅ (Vladimir, sre 9. 12., po poskusnem izrisu `whatsnextaction/video/wna-ai-assistant-poskus-9x16.mp4`); v predlogi obeh formatov
+- [x] #9 demo račun: `/mcp` prijava (Vladimir), priprava (Claude, sre 9. 12.): Next Actions 4, Inbox prazen, Christmas obstaja, New Year's Eve ni; odvečno v Someday
+- [ ] Čet 10. 12.: poskus asistenta in UI posnetki `ai-01-assistant`, `ai-02-lists` (Vladimir), montaža (Claude)
+- [ ] Analitika QubForge #3: pon 14. 12. (Claude, Chrome) → QF plan pogl. 6
+- [x] WNA prod: task "Revizija po 8 tednih" zaključen; rok "#9 UI posnetki" premaknjen na čet 10. 12. (Claude)
+- [x] WNA prod (Claude, sre 9. 12. popoldne): "#9 potrdi scenarij" zaključen; "#9 UI posnetki" je naslednja akcija, v opisu prijava v demo račun in potrditev 3D prizora; dodan task "Reddit: račun, skupine, pravila, prvi 2–3 komentarji" (rok ned 13. 12.)
+
+## Danes, tor 8. 12.
+- [x] QubForge #3: smer ✅ (Vladimir, tor 8. 12.): kritika evropske in slovenske birokracije, ki stoji pred ustvarjanjem in podjetništvom; ton ✅ (Vladimir): mehkejši, DDV za 27 držav kot lastna odločitev, zaključek "tri mesece prej v produkciji, prej stranke in možnost zaslužka"; osnutek 4 📝 (Claude) → `qubforge/objave/2026-12-08-objava-linkedin.md`; ⬜ potrditev besedila in mesecev 4 · 5 · 3 · 1 (Vladimir), slika 📝 osnutek (Claude) → `qubforge/video/qubforge-03-timeline-1x1.png`, ⬜ potrditev (Vladimir); nov čas objave ⬜ → objavljeno sre 9. 12.
+- [ ] ~~Potrditev scenarija #9 AI asistent (Vladimir, točke 1–6)~~ → sre 9. 12.
+- [ ] ~~#9 Julian, glasba, predloga, H12, demo račun (Claude, po potrditvi)~~ → sre 9. 12.
+- [ ] Reddit (Vladimir, ta teden): račun, skupine, pravila, prvi 2–3 komentarji
 
 ## Danes, pon 7. 12.
 - [x] Analitika #8 dan 3 (Claude, Chrome) → WNA plan pogl. 11: TikTok 252 (1,91 s) · IG 30 · YT 34 · LinkedIn QF 11 (3 ogledi, 1 klik) · admin ni prebran
-- [ ] Revizija po 8 tednih s tedensko tabelo (WNA plan pogl. 11), skupaj z Vladimirjem
+- [x] Revizija po 8 tednih s tedensko tabelo (WNA plan pogl. 11), skupaj z Vladimirjem (task v WNA prod zaključen sre 9. 12.)
   - [x] Platforme: vse štiri ostanejo (✅ Vladimir)
   - [x] Reddit v polnem obsegu za novoletni val (✅ Vladimir)
   - [x] Druge skupine, newsletterji in platforme za zagon na spisek v `whatsnextaction/registri-in-skupine.md`; mame in ADHD ne (✅ Vladimir)

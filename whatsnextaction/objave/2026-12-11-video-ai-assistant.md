@@ -2,12 +2,12 @@
 
 - Kanal: vse štiri (kot #8) → **LinkedIn QubForge (1:1)**, **Instagram Reels (9:16)**, **YouTube Shorts**, **TikTok** (✅ revizija 7. 12.: vsi videi na vse štiri).
 - Datum: **pet 11. 12. 2026** (LinkedIn QF 9:00–10:00, IG, Shorts in TikTok 17:00–18:00).
-- Cikel: pon 7. 12. scenarij (jaz) → **tor 8. 12. potrditev (ti)** → tor Julian, glasba, predloga, H12, demo račun (jaz) → **čet 10. 12. poskus asistenta in UI posnetki (ti, ✅ 7. 12.)** → čet popoldne montaža (jaz) → pet dopoldne pregled (ti) → pet 11. 12. objava (ti).
+- Cikel: pon 7. 12. scenarij (jaz) → **potrditev (ti): ✅ sre 9. 12.** (bila za tor 8. 12.) → sre 9. 12. Julian, glasba, predloga, H12, demo račun (jaz) → **čet 10. 12. poskus asistenta in UI posnetki (ti, ✅ 7. 12.)** → čet popoldne montaža (jaz) → pet dopoldne pregled (ti) → pet 11. 12. objava (ti).
 - Tema (koledar, ✅ Vladimir 23. 11.): AI asistent pred božičem. Iz feature-list: *"Tell it what's on your mind. It sorts it into your system."*
-- Vizual: 📝 pravi UI na **iPhonu** (native aplikacija, panel asistenta čez cel zaslon) + 3D prizor H12 + zaključna kartica.
+- Vizual: ✅ (Vladimir, sre 9. 12.) pravi UI na **iPhonu** (native aplikacija, panel asistenta čez cel zaslon) + 3D prizor H12 + zaključna kartica.
 - Sporočilo: 2 "vsaka stvar ima naslednji korak" → tagline *Know your next action.*
 - Dolžina: okoli 22 s
-- Status: 📝 osnutek (Claude, pon 7. 12.); ⬜ potrditev tor 8. 12. (Vladimir)
+- Status: ✅ scenarij potrjen (Vladimir, sre 9. 12.: točke 1–6, kot predlagano); priprava (Claude) sre 9. 12.
 
 Pravila: brez "GTD" v govoru; brez "AI-powered"; brez pomišljajev; vsak stavek naracije ima napis na zaslonu; oznaka AI ✅ samo Instagram; samodejni podnapisi nikjer; brez primerjave z drugimi aplikacijami; brez imen modelov in ponudnikov. Mirna verzija UI ✅: brez tipk, bliskov in približkov, UI 1,5–2×, rezi samo na mirujočih zaslonih.
 
@@ -20,7 +20,7 @@ Dva tedna pred prazniki je glava polna: službeni rok, darila, servis, šolska p
 - **Kontinuiteta z #7:** darila gredo v obstoječi projekt **Christmas** (demo račun ga ima od #7).
 - **AI pove naracija šele v drugi polovici** ("The assistant sorts it"), kartica pove, da ga ima vsak paket.
 
-## Scenarij (naracija EN, kadri) 📝
+## Scenarij (naracija EN, kadri) ✅ (Vladimir, sre 9. 12.)
 
 | s | Kader | Naracija (Julian) | Napis na zaslonu |
 |---|---|---|---|
@@ -60,15 +60,15 @@ Rezerve: R1 hook *"Everything you have to do before Christmas. In one sentence."
 
 ## Kaj potrebujem od tebe
 
-**Tor 8. 12. (potrditev)**
-- [ ] 1. Scenarij.
-- [ ] 2. Hook: *"Two weeks to the holidays. And all of it is in your head."* (R1 zgoraj)
-- [ ] 3. Naprava: 📝 iPhone (native aplikacija). Druga možnost: namizni splet (panel desno, seznam se v živo polni ob strani), boljše za LinkedIn, slabše berljivo na 9:16.
-- [ ] 4. 3D prizor H12: moški doma ob smreki odloži telefon (📝 da). Brez 3D je konec hladen, kot pri #7.
-- [ ] 5. Kartica: vrstica *The assistant comes with every plan* (Free ima 1.000 kreditov na mesec, okoli 11 zahtev s privzetim modelom), brez napovedi #10.
-- [ ] 6. Stavek za asistenta (zgoraj): imena in datumi ustrezajo?
+**Potrditev ✅ (Vladimir, sre 9. 12.)**
+- [x] 1. Scenarij. ✅
+- [x] 2. ✅ Hook: *"Two weeks to the holidays. And all of it is in your head."* (R1 zgoraj)
+- [x] 3. Naprava: ✅ iPhone (native aplikacija). Druga možnost: namizni splet (panel desno, seznam se v živo polni ob strani), boljše za LinkedIn, slabše berljivo na 9:16.
+- [x] 4. 3D prizor H12: moški doma ob smreki odloži telefon (✅ da). Brez 3D je konec hladen, kot pri #7.
+- [x] 5. ✅ Kartica: vrstica *The assistant comes with every plan* (Free ima 1.000 kreditov na mesec, okoli 11 zahtev s privzetim modelom), brez napovedi #10.
+- [x] 6. ✅ Stavek za asistenta (zgoraj): imena in datumi ustrezajo.
 
-**Tor 8. 12. (jaz)**
+**Sre 9. 12. (jaz)**
 - Demo račun prek MCP: Next Actions kratek (3–4 akcije), projekt Christmas obstaja, projekta New Year's Eve ni, Inbox prazen; stari pogovor z asistentom ti povem, da ga zbrišeš (⋯ → New conversation), ker MCP pogovora ne vidi.
 - Poskusni zagon na demo računu naredi ✅ Vladimir **čet 10. 12. pred snemanjem** (MCP asistenta ne more poklicati); po njem pobrišem, kar je asistent ustvaril, da je račun spet čist za snemanje.
 - Julian j1–j6, glasba, predloga 9:16 + 1:1 (osnova #8), H12 ključni kadri.
@@ -123,3 +123,62 @@ Rezerve: R1 hook *"Everything you have to do before Christmas. In one sentence."
 
 - Naslov: *Brain dump your holiday to-do list in one sentence*
 - Opis: *Two weeks to the holidays and all of it is in your head. Say it the way it comes and the WhatsNextAction assistant sorts it into actions, a calendar entry and a project, each with its next step. Start free at whatsnextaction.com* · #braindump #productivity #shorts
+
+---
+
+### Julian ✅ narejen (sre 9. 12.)
+
+V `video/ai-assistant/julian/` (`j1`–`j6`, mp3 + wav 48 kHz), preverjeno z Whisper (vsi stavki pravilni; j4 prepisan kot "Everything", izgovor je enak).
+
+| # | Stavek | s |
+|---|---|---|
+| j1 | Two weeks to the holidays. And all of it is in your head. | 3,6 |
+| j2 | Just say it the way it comes. | 1,4 |
+| j3 | The assistant sorts it into your system. | 2,1 |
+| j4 | Every thing gets its next step. | 2,0 |
+| j5 | Your head is free for the holidays. | 1,8 |
+| j6 | Know your next action. Start free at whatsnextaction.com. | 4,5 |
+
+Skupaj 15,4 s govora → video 23,0 s.
+
+### H12 ključni kadri (sre 9. 12.)
+
+V `video/higgsfield/3d/`: `H12-3d-1/2/3.png`, pregled `H12-pregled.jpg` (prvi levo je referenca H2b). Job ID: d1457273, 533998ba, 34205144.
+- H12-3d-1: temno zelen pulover, sklonjen naprej, z roko polaga telefon z zaslonom navzdol na mizico, skodelica čaja, smreka desno. Kader vsebuje dejanje (odloži telefon).
+- H12-3d-2: moder pulover, že naslonjen na kavč, roke v naročju, pogled proti lučkam, telefon in skodelica v ospredju na mizici.
+- H12-3d-3: bordo jopica, širši kader, skodelica v rokah, zaprte oči in izdih, sneg za oknom, telefon na mizici.
+Pregled v kadru videa (napis, navpično in kvadratno): `H12-pregled-v-kadru.jpg`. Napis in zatemnitev pokrijeta telefon na mizici pri vseh treh; v kvadratnem formatu telefona ni v kadru.
+✅ izbran **H12-3d-2** (Vladimir, sre 9. 12.).
+
+**Videa (sre 9. 12.)** (Kling 3.0 pro, 5 s, brez zvoka, 9:16, začetni kader H12-3d-2) v `video/higgsfield/3d/`, pregled `H12-video-pregled.jpg` (zgoraj 1, spodaj 2):
+- `H12-video-1.mp4` (8c6eef49): okoli 1 s odpre usta, glavo nasloni nazaj, oči zaprte do konca, na koncu nasmeh. Obraz je obrnjen navzgor, deluje kot spanje.
+- `H12-video-2.mp4` (1c82a89e): do 2,8 s pogled navzgor z odprtimi usti, nato pogleda lučke, zapre oči in konča z nasmehom v kamero.
+✅ v predlogi **H12-video-2** (potrdil Vladimir, sre 9. 12., po poskusnem izrisu): rez 2,95–5,04 s (brez odprtih ust), upočasnjeno na 0,7× z interpolacijo, zadnji kader podaljšan do 3,5 s → `assets/h12.mp4` v obeh variantah; check ✅.
+Poskusni izris z nadomestkom namesto UI: `video/wna-ai-assistant-poskus-9x16.mp4` (23,0 s).
+
+### Glasba ✅ narejena (sre 9. 12.)
+
+"One Last Click" od 12,75 s, 23,0 s, pojemanje 21,5–23,0; sprostitev pesmi (27,55 s) pade na **14,8 s, j5** ob začetku H12. `video/ai-assistant/music.wav`.
+
+### Predloga ✅ narejena (sre 9. 12.)
+
+`video/wna-ai-assistant/` (9:16, IG, Shorts, TikTok) in `video/wna-ai-assistant-1x1/` (LinkedIn QF), osnova #8 (okvir iPhona); `build.py` generira obe. Check ✅ (0 napak, kontrast 26/26), sivi nadomestek namesto UI in H12. Glas `ai-assistant/vo.wav`.
+- Časovnica: UI 0–14,4 · H12 14,4–17,6 · kartica 17,6–23,0.
+- Julian: j1 0,05 · j2 3,9 · j3 6,9 · j4 11,2 · j5 14,8 · j6 17,9.
+- Kartica: *Know your next action.* → *whatsnextaction.com* (19,6) → *The assistant comes with every plan.* (20,8).
+- ⬜ Po snemanju (čet 10. 12.): `cut_ui.py`.
+
+### Demo račun ✅ (Claude, sre 9. 12., po prijavi `/mcp`)
+
+Stanje pred poskusom asistenta:
+- **Next Actions (4):** *Renew passport*, *Back up the laptop*, *Fix the leaking tap* in naslednji korak projekta Christmas *Secret Santa at work*.
+- **Inbox:** prazen. Štirje elementi so v Someday (plumber, Mia, ski trip, "Naredi vabila za natašo").
+- **Projekti:** Q4 client report, Kitchen renovation, Christmas (9 odprtih akcij). Projekta New Year's Eve ni.
+- **V Someday:** 32 odvečnih akcij iz Next Actions in imena *Mom*, *Dad*, *Ana* iz projekta Christmas (da se ne mešajo z *Buy gifts for Mom*).
+- **V košu (povrnljivo):** obstoječa akcija *Call the bank about the new card*, ker jo asistent ustvari na novo.
+- **Today:** nespremenjen (4 akcije), v posnetkih ga ni.
+- Neznanka za poskus: projekt *Q4 client report* obstaja, zato asistent *Finish the Q4 report* lahko doda vanj in akcije ni na Next Actions. Po poskusu prilagodim.
+- Po poskusu (čet 10. 12.) dam v koš, kar je asistent ustvaril; Vladimir pred snemanjem zbriše pogovor (⋯ → New conversation).
+
+Strošek: Julian + 3 ključni kadri ≈ 4 krediti, 2 videa ≈ 17,5 kredita; skupaj ≈ 22 kreditov (1085,5 → 1063,8).
+

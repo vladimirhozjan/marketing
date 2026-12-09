@@ -37,7 +37,7 @@ LinkedIn stran QubForge (Vladimir deli objave s svojega profila). Spletna stran 
 | 1 | pet 9. 10. | QubForge launches WhatsNextAction | ✅ objavljeno |
 | – | od 16. 10. | WNA tedenski videi na strani (Capture 16. 10.) in What's new | ✅ teče |
 | 2 | tor 10. 11. | First month (mejniki WNA, kako delamo) | ✅ objavljeno |
-| 3 | tor 8. 12. | How we build (ali napoved native aplikacij) | 📝 |
+| 3 | sre 9. 12. | From idea to product (štiri faze v 13 mesecih, papirji pred prvo stranko; slika časovnice) | ✅ objavljeno |
 | 4 | tor 5. 1. 2027 | 2026 in one post | 📝 |
 
 ## Razlika do personal toka 📝
