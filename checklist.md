@@ -6,6 +6,8 @@
 - [x] #9 montaža 9:16 + 1:1, naslovnica, sličica (Claude) → `whatsnextaction/video/wna-ai-assistant-9x16.mp4`, `-1x1.mp4`
 - [x] #9 objava na vseh štirih (Claude na Vladimirjevo zahtevo, sob 12. 12.; prvotno pet 11. 12.): LinkedIn QF https://www.linkedin.com/feed/update/urn:li:activity:7537482471433461760/ · IG https://www.instagram.com/reel/Dg2O1hOqGLq/ · TikTok https://www.tiktok.com/@whatsnextaction/video/7718383483160104214 · YT https://youtube.com/shorts/XzayfyhO1mU. LinkedIn brez samodejnih podnapisov, IG z oznako AI, TikTok in YT brez; TikTok najprej v pregledu vsebine ("Only me"), nato javen. #gtd naknadno dodan na vseh štirih (✅ Vladimir: #gtd odslej obvezen)
 - [x] Demo račun po snemanju pospravljen (Claude)
+- [x] WNA prod: "#9 UI posnetki" in "#9 objava" zaključena; naslednja akcija je "#10 Weekly Review of the year: potrdi scenarij" (rok tor 15. 12.)
+- [x] QubForge #4 "2026 in one post" odpade ✅ (Vladimir): letni povzetek je samo personal #4 "Year one, honestly" (tor 22. 12.), stran QubForge jo deli. Koledar, QF plan in WNA prod (2 taska v koš, nov "Deli osebno objavo", rok 22. 12.) posodobljeni
 - [ ] ⬜ Task za razvoj: asistent včasih naredi prazen projekt (Vladimir odloči)
 
 ## Danes, sre 9. 12.

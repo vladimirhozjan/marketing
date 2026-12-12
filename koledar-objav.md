@@ -60,7 +60,7 @@ Zagon se je premaknil s pon 28. 9. na **pet 9. 10.** (✅ Vladimir, 8. 10.: najp
 | **pet 11. 12.** | whatsnextaction | **#9 AI asistent** pred božičem (✅ Vladimir, 23. 11.: AI prihranjen za 14 dni po #7) | vse štiri (oba) | ⬜ Someday/Maybe for the new year se premakne (kam: odprto) |
 | pon/tor 14.–15. 12. | whatsnextaction | What's new (če izid) | LinkedIn QF, IG, mail | |
 | **pet 18. 12.** | whatsnextaction | **#10 Weekly Review of the year** — "One review. The whole year. Fifteen minutes." Sporočilo 3 | vse štiri (oba) | sezonski; zadnji video leta |
-| **tor 22. 12. 8:30** | personal | **#4 Year one, honestly** — prvo leto podjetja: kaj bi naredil drugače | LinkedIn | osnutek tor 15. 12. |
+| **tor 22. 12. 8:30** | personal | **#4 Year one, honestly** — prvo leto podjetja: kaj bi naredil drugače | LinkedIn (+ deli stran QubForge) | osnutek tor 15. 12.; edini letni povzetek ✅ (Vladimir, 12. 12.) |
 | pet 25. 12. / pet 1. 1. | — | **premor** (brez videa) | — | naslednji video pet 8. 1. 2027: januarska faza *Systems, not resolutions.* |
 | ted 14.–18. 12. | — | **Načrt januarja**: januarski videi + Product Hunt + native | — | na podlagi revizije 7. 12. |
 
@@ -68,7 +68,7 @@ Zagon se je premaknil s pon 28. 9. na **pet 9. 10.** (✅ Vladimir, 8. 10.: najp
 - Video **Engage dashboard** ("Open the app. See exactly what to do. Close the app."): prekriva se z #3 Next Actions + Today.
 - Video **Projects** ("A project isn't a task. It's an outcome with steps.").
 - Video **Delegation (Team)** ("Delegate it. It leaves your list and lands in theirs."): uvod Team paketa, dobro sovpada z januarskim vrhom.
-- QubForge **#4 2026 in one post**: tor 5. 1. 2027 (ker je po zamiku decembrski termin 22. 12. personal); če Product Hunt pade na 5. 1., gre QubForge na tor 12. 1.
+- ~~QubForge **#4 2026 in one post**~~ odpade ✅ (Vladimir, 12. 12.): skoraj enaka kot personal #4 "Year one, honestly"; letni povzetek je samo osebna objava 22. 12., stran QubForge jo deli.
 
 ## Plavajoči dogodki (datum še ni znan)
 

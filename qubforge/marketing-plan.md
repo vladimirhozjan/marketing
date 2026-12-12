@@ -38,7 +38,7 @@ LinkedIn stran QubForge (Vladimir deli objave s svojega profila). Spletna stran 
 | – | od 16. 10. | WNA tedenski videi na strani (Capture 16. 10.) in What's new | ✅ teče |
 | 2 | tor 10. 11. | First month (mejniki WNA, kako delamo) | ✅ objavljeno |
 | 3 | sre 9. 12. | From idea to product (štiri faze v 13 mesecih, papirji pred prvo stranko; slika časovnice) | ✅ objavljeno |
-| 4 | tor 5. 1. 2027 | 2026 in one post | 📝 |
+| 4 | ~~tor 5. 1. 2027~~ | ~~2026 in one post~~ odpade ✅ (Vladimir, 12. 12.): enako kot personal #4; stran deli osebno objavo 22. 12. | ✅ |
 
 ## Razlika do personal toka 📝
 | | Personal ("I") | QubForge ("we") |
