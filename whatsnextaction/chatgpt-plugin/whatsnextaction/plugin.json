@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "whatsnextaction",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Capture, clarify and plan your tasks from ChatGPT: inbox, next actions, projects and Today.",
   "author": {
     "name": "QubForge d.o.o.",

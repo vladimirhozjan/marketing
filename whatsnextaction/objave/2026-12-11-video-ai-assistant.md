@@ -7,7 +7,7 @@
 - Vizual: ✅ (Vladimir, sre 9. 12.) pravi UI na **iPhonu** (native aplikacija, panel asistenta čez cel zaslon) + 3D prizor H12 + zaključna kartica.
 - Sporočilo: 2 "vsaka stvar ima naslednji korak" → tagline *Know your next action.*
 - Dolžina: okoli 22 s
-- Status: ✅ scenarij potrjen (Vladimir, sre 9. 12.: točke 1–6, kot predlagano); priprava (Claude) sre 9. 12.
+- Status: ✅ objavljeno sob 12. 12. · ✅ scenarij potrjen (Vladimir, sre 9. 12.: točke 1–6, kot predlagano); priprava (Claude) sre 9. 12.
 
 Pravila: brez "GTD" v govoru; brez "AI-powered"; brez pomišljajev; vsak stavek naracije ima napis na zaslonu; oznaka AI ✅ samo Instagram; samodejni podnapisi nikjer; brez primerjave z drugimi aplikacijami; brez imen modelov in ponudnikov. Mirna verzija UI ✅: brez tipk, bliskov in približkov, UI 1,5–2×, rezi samo na mirujočih zaslonih.
 
@@ -80,11 +80,11 @@ Rezerve: R1 hook *"Everything you have to do before Christmas. In one sentence."
 | `ai-01-assistant` | panel asistenta odprt, prazen pogovor, stavek že prilepljen v polje (tipkovnica skrita, če gre) | 2 s miru, Send, počakaj, da asistent konča (ne tapaj), 3 s miru na Changes | odgovor asistenta s seznamom Changes |
 | `ai-02-lists` | isti zaslon kot konec `ai-01` | zapri panel (×), Next Actions 2 s miru, odpri Projects → New Year's Eve, 2 s miru | projekt New Year's Eve s prvim korakom |
 
-- [ ] 7. `ai-01-assistant`
-- [ ] 8. `ai-02-lists`
+- [x] 7. `ai-01-assistant` (Vladimir, sob 12. 12., svetla tema, drugi posnetek; tipkovnice se ne da skriti)
+- [x] 8. `ai-02-lists` (Vladimir, sob 12. 12., svetla tema; konča v projektu s prvim korakom). Temna posnetka shranjena kot `raw/*-dark.mp4`.
 
 **Pet 11. 12. (objavljaš ti)**
-- [ ] 9. Opisi po platformah (spodaj).
+- [x] 9. Objavljeno sob 12. 12. (Claude na Vladimirjevo zahtevo): LinkedIn QF https://www.linkedin.com/feed/update/urn:li:activity:7537482471433461760/ · IG https://www.instagram.com/reel/Dg2O1hOqGLq/ · TikTok https://www.tiktok.com/@whatsnextaction/video/7718383483160104214 · YT https://youtube.com/shorts/XzayfyhO1mU
 
 ## Higgsfield prizor H12 (izvedem jaz prek MCP, če potrdiš točko 4)
 
@@ -103,26 +103,26 @@ Rezerve: R1 hook *"Everything you have to do before Christmas. In one sentence."
 >
 > The assistant comes with every plan. Start free at whatsnextaction.com
 >
-> #productivity #holidays #mentalload
+> #productivity #holidays #mentalload #gtd
 
 **Instagram Reels** (oznaka AI ✅)
 
 > Two weeks to the holidays. All of it in your head. 🎄
 > Say it the way it comes. The assistant sorts it into your system, every thing with its next step.
 > Start free at whatsnextaction.com (link in bio)
-> #mentalload #holidayseason #productivity #workingmom #todolist
+> #mentalload #holidayseason #productivity #workingmom #todolist #gtd
 
 **TikTok** (brez oznake AI)
 
 > Two weeks to the holidays. All of it in your head. 🎄
 > Say it the way it comes. The assistant sorts it into your system, every thing with its next step.
 > Start free at whatsnextaction.com (link in bio)
-> #mentalload #holidayseason #productivity #todolist #braindump
+> #mentalload #holidayseason #productivity #todolist #braindump #gtd
 
 **YouTube Shorts**
 
 - Naslov: *Brain dump your holiday to-do list in one sentence*
-- Opis: *Two weeks to the holidays and all of it is in your head. Say it the way it comes and the WhatsNextAction assistant sorts it into actions, a calendar entry and a project, each with its next step. Start free at whatsnextaction.com* · #braindump #productivity #shorts
+- Opis: *Two weeks to the holidays and all of it is in your head. Say it the way it comes and the WhatsNextAction assistant sorts it into actions, a calendar entry and a project, each with its next step. Start free at whatsnextaction.com* · #braindump #productivity #shorts #gtd
 
 ---
 
@@ -166,7 +166,13 @@ Poskusni izris z nadomestkom namesto UI: `video/wna-ai-assistant-poskus-9x16.mp4
 - Časovnica: UI 0–14,4 · H12 14,4–17,6 · kartica 17,6–23,0.
 - Julian: j1 0,05 · j2 3,9 · j3 6,9 · j4 11,2 · j5 14,8 · j6 17,9.
 - Kartica: *Know your next action.* → *whatsnextaction.com* (19,6) → *The assistant comes with every plan.* (20,8).
-- ⬜ Po snemanju (čet 10. 12.): `cut_ui.py`.
+- ✅ `cut_ui.py` (sob 12. 12., svetla tema): ai-01 0–11,5 (polje, Send, Thinking, Changes), ai-02 11,2–14,7 (Projects, projekt Plan New Year's Eve with the Hendersons s prvim korakom), prelivanje 0,3 s.
+
+### Montaža 📝 (Claude, sob 12. 12.)
+
+`video/wna-ai-assistant-9x16.mp4` (IG, Shorts, TikTok) in `video/wna-ai-assistant-1x1.mp4` (LinkedIn QF), 23,0 s; naslovnica `wna-ai-assistant-cover-9x16.jpg` in sličica `wna-ai-assistant-thumbnail-1x1.jpg` (kader 1,7 s). Check ✅ obe. ⬜ pregled (Vladimir).
+
+Poskusi (sob 12. 12.): asistent ni vedno enak. Dvakrat projekt s korakom, enkrat samo akcija, dvakrat prazen projekt (napaka aplikacije: projekt brez naslednjega koraka). Stavek zato konča z "…, starting with a call to them." (✅ Vladimir) in drug model (Vladimir). Posneto: 5 akcij, termin 17. 12. ob 18:00, projekt Plan New Year's Eve with the Hendersons s korakom *Call the Hendersons about New Year's Eve*. Po vsakem poskusu vse v koš (Claude). V projektu je izid z znakom "—" (besedilo asistenta).
 
 ### Demo račun ✅ (Claude, sre 9. 12., po prijavi `/mcp`)
 

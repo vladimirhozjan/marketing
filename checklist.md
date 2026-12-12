@@ -1,4 +1,12 @@
-# Checklista (stanje: sreda 9. 12. 2026)
+# Checklista (stanje: sobota 12. 12. 2026)
+
+## Danes, sob 12. 12.
+- [x] #9 poskus asistenta (Vladimir) in čiščenje demo računa (Claude)
+- [x] #9 UI posnetki `ai-01-assistant`, `ai-02-lists` (Vladimir), ponovno v svetli temi; stavek konča s "starting with a call to them"
+- [x] #9 montaža 9:16 + 1:1, naslovnica, sličica (Claude) → `whatsnextaction/video/wna-ai-assistant-9x16.mp4`, `-1x1.mp4`
+- [x] #9 objava na vseh štirih (Claude na Vladimirjevo zahtevo, sob 12. 12.; prvotno pet 11. 12.): LinkedIn QF https://www.linkedin.com/feed/update/urn:li:activity:7537482471433461760/ · IG https://www.instagram.com/reel/Dg2O1hOqGLq/ · TikTok https://www.tiktok.com/@whatsnextaction/video/7718383483160104214 · YT https://youtube.com/shorts/XzayfyhO1mU. LinkedIn brez samodejnih podnapisov, IG z oznako AI, TikTok in YT brez; TikTok najprej v pregledu vsebine ("Only me"), nato javen. #gtd naknadno dodan na vseh štirih (✅ Vladimir: #gtd odslej obvezen)
+- [x] Demo račun po snemanju pospravljen (Claude)
+- [ ] ⬜ Task za razvoj: asistent včasih naredi prazen projekt (Vladimir odloči)
 
 ## Danes, sre 9. 12.
 - [x] QubForge #3 "From idea to product" objavljen s sliko časovnice (Vladimir, sre 9. 12. ob 10:14): https://www.linkedin.com/posts/qubforge_in-europe-a-small-company-meets-the-paperwork-activity-7536357610447511552-vZFN
@@ -8,7 +16,8 @@
 - [x] #9 Julian (Whisper ✅), glasba, predloga 9:16 + 1:1 (check ✅) (Claude, sre 9. 12.)
 - [x] #9 H12: ključni kader ✅ H12-3d-2 in video 2 ✅ (Vladimir, sre 9. 12., po poskusnem izrisu `whatsnextaction/video/wna-ai-assistant-poskus-9x16.mp4`); v predlogi obeh formatov
 - [x] #9 demo račun: `/mcp` prijava (Vladimir), priprava (Claude, sre 9. 12.): Next Actions 4, Inbox prazen, Christmas obstaja, New Year's Eve ni; odvečno v Someday
-- [ ] Čet 10. 12.: poskus asistenta in UI posnetki `ai-01-assistant`, `ai-02-lists` (Vladimir), montaža (Claude)
+- [x] Čiščenje diska (Vladimir, sre 9. 12.: vmesne datoteke starih objav, od neobjavljenega nič): pobrisanih 76 datotek, 227 MB (Claude). Pri objavljenih videih #1–#8 ni več izrisov v `renders/`, izrezov `assets/*.mp4`, poskusnega izrisa weekly-review in podvojenega zvoka (ostane po en izvod `vo.wav` in `music.wav`). Nato ✅ "oboje" (Vladimir, sre 9. 12.): pobrisanih 32 surovih posnetkov objavljenih videov (693 MB: `whatsnextaction/video/raw/` razen `hero-*` in zvoka, `personal/video/raw/`) in predpomnilniki orodij npm, HyperFrames, Puppeteer (≈ 3,5 GB, orodja jih sama znova prenesejo). Skupaj sproščeno ≈ 4,4 GB, disk 18 → 22 GB prosto. Ostanejo končni videi, naslovnice, `higgsfield/`, Julianovi posnetki, po en izvod zvoka, koda, landing `hero-*`, vse od #9. Starih videov #1–#8 ni več mogoče znova zmontirati. Nato ✅ (Vladimir, sre 9. 12.) v `higgsfield/3d/` pobrisane neizbrane različice in pregledne slike prizorov H4–H11 (42 datotek, 82 MB). Ostanejo referenca `H2b-3d-2.png`, izbrani ključni kadri in videi H1–H11 in vse H12. Odstranjena prazna mapa `personal/video/raw/`.
+- [x] ~~Čet 10. 12.: poskus asistenta in UI posnetki, montaža~~ → sob 12. 12.
 - [ ] Analitika QubForge #3: pon 14. 12. (Claude, Chrome) → QF plan pogl. 6
 - [x] WNA prod: task "Revizija po 8 tednih" zaključen; rok "#9 UI posnetki" premaknjen na čet 10. 12. (Claude)
 - [x] WNA prod (Claude, sre 9. 12. popoldne): "#9 potrdi scenarij" zaključen; "#9 UI posnetki" je naslednja akcija, v opisu prijava v demo račun in potrditev 3D prizora; dodan task "Reddit: račun, skupine, pravila, prvi 2–3 komentarji" (rok ned 13. 12.)
