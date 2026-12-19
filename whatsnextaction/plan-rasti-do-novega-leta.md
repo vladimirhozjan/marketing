@@ -79,7 +79,7 @@ Ljudje, ki uporabljajo Claude ali ChatGPT za delo, iščejo, kam priklopiti svoj
 
 ### V5 · Novoletni val "Systems, not resolutions" (26. 12. – 10. 1.)
 Najboljši teden v letu za produktivnost: ljudje *iščejo* sistem.
-1. **Product Hunt tor 5. 1. 2027** ✅ (Vladimir, 13. 11.; 31. 12., 1. 1. in sob 2. 1. zavrnjeni: prazniki in vikend pomenijo malo prometa, cilj so registracije, ne značka): priprava od 14. 12., lovec (hunter), 5 slik, prvi komentar, obveščeni beta uporabniki in mreža iz V4.
+1. **Product Hunt** ✅ **premaknjen na tor 26. 1. 2027** (Vladimir, 19. 12.: FEAT-145 še draft, priprava ni začeta); prvotno tor 5. 1. 2027 (Vladimir, 13. 11.; 31. 12., 1. 1. in sob 2. 1. zavrnjeni: prazniki in vikend pomenijo malo prometa, cilj so registracije, ne značka): priprava od 14. 12., lovec (hunter), 5 slik, prvi komentar, obveščeni beta uporabniki in mreža iz V4.
 2. **Ponudba (✅ D5):** letni Pro −50 % samo za Product Hunt (kupon/povezava PH), 5.–12. 1. 2027. Novoletni val brez popusta nosi 14-dnevni preizkus (D2). ⚠️ Oboje pride po 10. 12.: FEAT-145 mora biti v produkciji do 4. 1., FEAT-139 čim prej pred 26. 12.; če preizkus ne pride pravočasno, val nosi samo Free in mail "New year, new system" brez omembe preizkusa.
 3. Video #9 in #10 (že v koledarju) dobita CTA na ponudbo; mail vsem registriranim.
 4. Skupnosti (iz `registri-in-skupine.md`): po šestih tednih sodelovanja Vladimir omeni WNA tam, kjer pravila dovolijo; Show HN in Indie Hackers v tednu Product Hunta.

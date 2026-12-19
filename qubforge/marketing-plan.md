@@ -54,8 +54,10 @@ LinkedIn stran QubForge (Vladimir deli objave s svojega profila). Spletna stran 
 |---|---|---|---|---|---|---|
 | #2 First month (tor 10. 11., povezava brez slike) | 3 (pet 13. 11.) | 51 | 2 (3,9 %) | 1 | 1 (Vladimir) | 7,8 % |
 | #2 First month | 24 (pet 4. 12.) | 74 | 2 (2,7 %) | 2 | 1 (Vladimir) | 6,76 % |
+| #3 From idea to product (sre 9. 12., slika časovnice) | 7 (sre 16. 12.) | 40 | 2 (5 %) | 2 (+1 komentar) | 1 | 15 % |
 
 Primerjava v istem obdobju (WNA videi na strani): #3 Next + Today 36 prikazov · #4 Waiting For 47 · #5 Context tags 20 (dan 0). Stran skupaj 13. 10.–11. 11.: 286 prikazov (+522 %), 7 reakcij, 1 repost. Stran 3. 11.–2. 12.: 301 prikaz (+31,4 %), 7 reakcij, 0 komentarjev, 1 repost. WNA videi do 4. 12. (30 dni): #5 53 prikazov · #6 72 · #7 20 · #8 10 (dan 0).
+- 📝 #3 (dan 7): 40 prikazov, najvišja angažiranost strani doslej (15 %), prvi komentar. Prikazi pod #2 (51 na dan 3). Za primerjavo WNA videi na strani: #8 Email to Inbox 35 prikazov (dan 12), #9 AI asistent 34 (dan 4). Stran 15. 11.–14. 12.: 231 prikazov (+33,2 %), 6 reakcij, 1 komentar, 1 repost.
 - 📝 #2 je doslej najbolj videna objava strani in edina s kliki na povezavo, a v absolutnih številkah majhna (51); doseg nosi Vladimirjev repost.
 - ⚠ Predogled povezave kaže naslov strani "WhatsNextAction — GTD App for Getting Things Done" (OG naslov whatsnextaction.com). To je v nasprotju s pravilom "brez GTD app kot ime produkta" in ima pomišljaj. ✅ popravljeno v `wna_web/main/src/main-app/router/router.js` (Claude, 13. 11., na Vladimirjevo zahtevo): "WhatsNextAction | Know your next action, built around GTD"; necommitano, velja po buildu in deployu.
 

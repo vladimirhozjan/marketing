@@ -38,7 +38,7 @@ LinkedIn osebni profil. Vse v angleščini. (X za personal: morda kasneje za bui
 | – | pet 9. 10. | deli QubForge #1 z enim stavkom | ✅ deljeno |
 | 2 | tor 27. 10. | Building software in the age of agents (kako je nastal WNA, prehod na razvoj z agenti) | ✅ osnutek v2 |
 | 3 | tor 24. 11. | A day with my team of agents (nadaljevanje #2) | ✅ tema |
-| 4 | tor 22. 12. | Year one, honestly | 📝 |
+| 4 | tor 22. 12. | Year one, honestly | ✅ besedilo in vizual (Vladimir, 19. 12.) |
 
 ## Pravila 📝
 - Nikoli neposredna prodaja WNA; deli in komentira.

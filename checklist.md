@@ -1,4 +1,26 @@
-# Checklista (stanje: sobota 12. 12. 2026)
+# Checklista (stanje: sobota 19. 12. 2026)
+
+## Danes, pet 18. 12.
+- [x] #10 UI posnetki (Claude, zvečer): nov simulator "iPhone 17 Marketing" (iPhone 17 zasedajo UI testi WNA, Device Hub v Xcode 27 ne sprejme klikov orodja), strežnik Production, angleška tipkovnica; Vladimir se je prijavil, potek je izvedel začasni UI test (tapi in tipkanje), Claude snemal → `whatsnextaction/video/raw/yr-raw.mp4`, `yr-raw-2.mp4`; rez `wna-year-review/cut_ui.py` (UI največ 2×, trdi rezi), check ✅, osnutek ✅
+- [x] Demo račun pospravljen (Claude): cilj izbrisan, projekt "Plan the summer trip" s korakom v košu
+- [x] H13: kader 2 (brez pripomb), 2 videa Kling 5 s 9:16; 📝 v predlogi video 1 (usta zaprta) → ⬜ potrditev (Vladimir)
+- [x] #10 končni izris (Claude) → `whatsnextaction/video/wna-year-review-9x16.mp4`, `-1x1.mp4` (23,8 s), naslovnica `wna-year-review-cover-9x16.jpg`, sličica `wna-year-review-thumbnail-1x1.jpg` (kader 2,6 s)
+- [x] #10 pregled ✅ (Vladimir, sob 19. 12.: H13 video 1 potrjen) in objava na vseh štirih (Claude na Vladimirjevo zahtevo, sob 19. 12.): LinkedIn QF https://www.linkedin.com/feed/update/urn:li:activity:7539828506860425216/ · IG https://www.instagram.com/reel/DhG5XLIKRMM/ · TikTok https://www.tiktok.com/@whatsnextaction/video/7720784938609462550 · YT https://youtube.com/shorts/ol7OFQn5d7Y. LinkedIn brez samodejnih podnapisov, IG z oznako AI, TikTok in YT brez; vsi z #gtd
+- [x] Načrt januarja ✅ (Vladimir, sob 19. 12.) → `whatsnextaction/nacrt-januar-2027.md`; Product Hunt premaknjen na tor 26. 1.; Android v Google Play → pet 8. 1. video "Now in the App Store and Play Store"
+- [x] Personal #4 pregledan proti objavam #1–#3 in QubForge #3 ter predelan (Claude, sob 19. 12.): nauk 1 usklajen z objavo #2, nauk 3 z Vladimirjevo ugotovitvijo o vrednosti softwarea, "EU" namesto "Europe", brez "half a year", zaključek po Vladimirjevi opombi 19. 12. → `personal/objave/2026-12-22-objava-linkedin.md`; ✅ besedilo potrjeno (Vladimir, sob 19. 12.); vizual ✅ različica 1 (Vladimir, 19. 12.), zamišljen izraz, risan obraz s podobnostjo po izvirni fotografiji (`personal/video/ref-vladimir.jpg`), brez svečke (Claude, popravki po pripombah) → `personal/video/personal-04-year-one-1x1.png`, neizbrane pobrisane; ✅ končna slika potrjena (Vladimir, sob 19. 12.); pripravljeno za objavo tor 22. 12. 8:30
+- [x] Analitika #9 dan 7 (Claude, sob 19. 12.) → WNA plan: TikTok 280 · IG 25 · YT 62 (najboljši Short doslej) · LinkedIn QF 37
+
+## Danes, sre 16. 12.
+- [x] Scenarij #10 Pregled leta (Horizons) 📝 (Claude) → `whatsnextaction/objave/2026-12-18-video-year-review.md`; ✅ potrjen (Vladimir, sre 16. 12.), UI posnetki čet 17. 12.
+- [x] #10 priprava (Claude): demo račun, Julian j1–j6 (Whisper ✅), glasba, predloga 9:16 + 1:1 (check ✅), H13 trije ključni kadri; ⬜ izbira H13 (Vladimir)
+- [x] Osnutek personal #4 "Year one, honestly" 📝 (Claude) → `personal/objave/2026-12-22-objava-linkedin.md`; ⬜ potrditev in vizual (Vladimir, čet 17. 12.)
+- [ ] #10 UI posnetki: Claude posname v simulatorju iPhone 17, ko se Vladimir prijavi v demo račun (gesla Claude ne vpisuje); ⬜ izbira H13 čet 17. 12.
+- [x] Analitika QubForge #3 dan 7 (Claude, Chrome) → QF plan: 40 prikazov, 2 klika (5 %), 2 reakciji, 1 komentar, 1 repost, angažiranost 15 %
+- [ ] Reddit: račun, skupine, pravila (rok ned 13. 12. zamujen)
+
+## Danes, pon 14. 12.
+- [x] ChatGPT vtičnik WhatsNextAction 1.0.2 oddan v pregled (Vladimir; 1.0.1 zavrnjen 10. 12. zaradi prijave in manjkajočih podatkov za predstavitveni račun). WNA prod: task "Zaženi popravek prijave ChatGPT" zaključen, "Publish" posodobljen na 1.0.2, čaka OpenAI. Stanje 14. 12. (Claude, Chrome): 1.0.2 In review, Not published, ocena konca pregleda 25. 12. 2026. Claude Directory: javna stran vodi na vnos WhatsNextAction (še v imeniku). PR #5654 odprt, brez sprememb od 24. 11.
+- [x] ~~Analitika QubForge #3~~ → sre 16. 12.
 
 ## Danes, sob 12. 12.
 - [x] #9 poskus asistenta (Vladimir) in čiščenje demo računa (Claude)
