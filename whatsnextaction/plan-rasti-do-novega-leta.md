@@ -112,7 +112,7 @@ Podatki so jasni: TikTok prinese doseg, ne gledanja; YouTube in LinkedIn QF skor
 | **14.–20. 12.** | priprava PH | izbereš lovca, potrdiš ponudbo | Product Hunt paket, novoletna kampanja, video #10 | FEAT-139 preizkus (do 23. 12.), 141 nadgradnja |
 | **21.–27. 12.** | premor objav | personal #4 | načrt januarja, maili v čakalni vrsti | 140 Empty your head, 142 maili (če gre) |
 | **28. 12.–3. 1.** | novoletni val | skupnosti (kjer dovoljeno) | mail "New year, new system", objave | |
-| **4.–10. 1.** | **Product Hunt tor 5. 1.** | ves dan na PH, Show HN, Indie Hackers | prvi komentar, odgovori, analitika | 145 preverjen v produkciji do 4. 1. |
+| **4.–10. 1.** | ~~Product Hunt tor 5. 1.~~ → **tor 26. 1.** (✅ Vladimir, 19. 12.; glej `nacrt-januar-2027.md`) | ves dan na PH, Show HN, Indie Hackers | prvi komentar, odgovori, analitika | 145 preverjen v produkciji do 4. 1. |
 
 ---
 
