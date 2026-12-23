@@ -18,7 +18,7 @@
 2. YouTube Studio → **Customization**:
    - *Branding:* Picture = avatar; Banner = `brand/icons/wna-youtube-banner-G4-2560x1440.png`; Video watermark = `brand/icons/wna-watermark-G4-150.png` (prikaz: entire video).
    - *Basic info:* Handle **@whatsnextaction**; Description (spodaj); Links: whatsnextaction.com (ime "Start free"); Contact email.
-   - *Layout:* pusti privzeto, do zagona ni videov.
+   - *Layout:* pusti privzeto.
 3. Settings → Channel → Advanced: **Audience: No, not made for kids**. Settings → Upload defaults: Visibility *Private* (da se ne zgodi nesreča), Category *Science & Technology* ali *Howto & Style*, Language English.
 4. Settings → Community: Automated filters → Hold potentially inappropriate comments for review.
 
@@ -62,7 +62,7 @@ Odpri račun @whatsnextaction z avatarjem in linkom, brez objav. Bio: "Know your
 
 ## 5. Po odprtju
 - Vpiši ročice in gesla v upravitelja gesel; v `whatsnextaction/marketing-plan.md` pogl. 6 dodaj vrstico z URL-ji profilov.
-- Sledi si sam z osebnih računov; nič drugega do zagona (opcijski teaser pet 18. 9.).
+- Sledi si sam z osebnih računov.
 - Oznaka AI pri vsakem videu ✅ (Vladimir, 9. 10.): **Instagram** *Add AI label* vklopi (realističen AI glas); **TikTok** *AI-generated content* izklopljeno; **YouTube** *Uporaba umetne inteligence* "Ne". Velja, dokler so prizori animirani in glas ne posnema resnične osebe.
 - TikTok razkritje ✅ (Vladimir, 16. 10.): *Disclose post content* → **Your brand** obkljukano (promocija lastnega produkta, oznaka "Promotional content"); *Branded content* prazno.
 - YouTube občinstvo: vedno **"Ne, ni za otroke"**, sicer YouTube zaklene komentarje (16. 10. pri Capture).
